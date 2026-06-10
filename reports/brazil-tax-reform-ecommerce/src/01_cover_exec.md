@@ -1,95 +1,98 @@
 <div class="masthead">
-<p class="eyebrow">Thematic Equity Research &nbsp;|&nbsp; Brazil — Retailing, E-commerce & Software</p>
-<p class="date">June 10, 2026</p>
+<p class="eyebrow">Research Temático de Equities &nbsp;|&nbsp; Brasil — Varejo, E-commerce & Software</p>
+<p class="date">10 de junho de 2026</p>
 </div>
 
-# Tax Reform Primer: The Great Replatforming of Brazilian E-commerce
+# Primer da Reforma Tributária: O Grande "Replatforming" do E-commerce Brasileiro
 
-## Why the 2026-2033 Dual-VAT Transition Is the Biggest Structural Event for Marketplaces, Sellers and the Software Layer Since the Smartphone
+## Por que a Transição do IVA Dual em 2026-2033 É o Maior Evento Estrutural para Marketplaces, Sellers, Indústria e a Camada de Software Desde o Smartphone
 
-**Net/Net:** In this thematic report, we analyze how Brazil's consumption tax reform — Constitutional Amendment 132/2023, regulated by Complementary Laws 214/2025 and 227/2026 — will rewire the economics of the country's R$380bn e-commerce market. The reform replaces five overlapping taxes (ICMS, ISS, PIS, Cofins, IPI) with a dual VAT (CBS + IBS) at a combined reference rate of ~28%, collected increasingly *at the point of payment* via split payment, with **marketplaces legally co-liable for sellers' taxes** for the first time. We believe the 2027-2029 window will trigger a formalization shock across the ~3-4 million-strong seller long tail, transfer ~R$7-9bn of tax float out of seller working capital, raise the effective cost of marketplace fees for Simples Nacional sellers by ~3.5-4.0p.p. of GMV, and force a re-optimization of fulfillment footprints as five decades of tax-driven logistics geography unwind. Our proprietary **Reform Readiness Score** ranks 11 platform ecosystems on exposure vs. preparedness: we see **Mercado Libre, Amazon Brazil and Magalu** as relative winners (compliance scale + fintech rails turn the reform into a moat), the **fiscal software layer (ERPs, integration hubs, tax tech)** as the clearest secular beneficiary — a "SPED moment" worth an estimated R$4-5bn in incremental annual spend by 2030 — and **cross-border platforms and informality-dependent long-tail models** as structurally challenged. The single most underappreciated point, in our view: the reform converts tax compliance from a seller's private problem into **platform infrastructure**, accelerating concentration of Brazilian e-commerce.
+**Net/Net:** Neste relatório temático, analisamos como a reforma tributária do consumo — Emenda Constitucional 132/2023, regulamentada pelas Leis Complementares 214/2025 e 227/2026 — vai reconfigurar a economia do mercado de e-commerce brasileiro de R$380 bi. A reforma substitui cinco tributos sobrepostos (ICMS, ISS, PIS, Cofins, IPI) por um IVA dual (CBS + IBS) com alíquota de referência combinada de ~28%, recolhido crescentemente *no momento do pagamento* via split payment, com **marketplaces legalmente corresponsáveis pelos tributos dos sellers** pela primeira vez. Acreditamos que a janela 2027-2029 vai disparar um choque de formalização na cauda longa de ~3-4 milhões de sellers, transferir ~R$7-9 bi de float tributário para fora do capital de giro dos sellers, elevar em ~3,5-4,0 p.p. do GMV o custo efetivo das tarifas de marketplace para sellers do Simples Nacional e forçar a reotimização das malhas de fulfillment, à medida que cinco décadas de geografia logística movida a incentivo fiscal se desfazem. Para a **indústria e as marcas**, a reforma remove as três maiores barreiras tributárias ao direct-to-consumer (ST, DIFAL e créditos perdidos no custo de canal) — avaliamos três cenários para a desintermediação. Nosso **Score de Preparo para a Reforma** proprietário ranqueia 11 ecossistemas de plataforma em exposição vs. preparo: vemos **Mercado Livre, Amazon Brasil e Magalu** como vencedores relativos (escala de compliance + trilhos fintech transformam a reforma em fosso competitivo), a **camada de software fiscal (ERPs, hubs de integração, tax tech)** como o beneficiário secular mais claro — um "momento SPED" que estimamos valer R$4-5 bi de gasto incremental anual até 2030 — e **plataformas cross-border e modelos dependentes de informalidade** como estruturalmente desafiados. O ponto mais subestimado, em nossa visão: a reforma converte o compliance tributário de problema privado do seller em **infraestrutura de plataforma**, acelerando a concentração do e-commerce brasileiro.
 
 <div class="sidebar">
-<p><strong>What's in This Report?</strong></p>
+<p><strong>O que tem neste relatório?</strong></p>
 <ul>
-<li>A practitioner's guide to the reform: rates, timeline, split payment, platform liability under LC 214/2025 & LC 227/2026;</li>
-<li>Full theoretical, practical and financial impact mapping for <strong>sellers</strong> (margin walks by archetype, the B2B credit gap, the Simples hybrid decision, working capital math);</li>
-<li>Impact analysis for <strong>platforms</strong>: take-rate wedge, liability costs, 1P/3P calculus, logistics re-optimization, fintech upside;</li>
-<li>The <strong>software layer</strong> deep dive: ERPs, integration hubs and tax tech as the reform's picks-and-shovels trade;</li>
-<li>Five testable hypotheses on the post-reform market configuration of Brazilian e-commerce;</li>
-<li>Proprietary <strong>Reform Readiness Score</strong> ranking 11 platform ecosystems;</li>
-<li>Scenario analysis: GMV-at-risk sensitivity, category price impacts, and a 2026-2033 investor trigger calendar.</li>
+<li>Guia prático da reforma: alíquotas, cronograma, split payment, responsabilidade das plataformas na LC 214/2025 e LC 227/2026;</li>
+<li>Mapeamento completo dos impactos teóricos, práticos e financeiros para <strong>sellers</strong> (caminhadas de margem por arquétipo, gap de crédito B2B, a decisão do Simples híbrido, matemática do capital de giro);</li>
+<li>Análise de impacto para as <strong>plataformas</strong>: cunha no take rate, custos de responsabilidade, cálculo 1P/3P, reotimização logística, upside de fintech;</li>
+<li><strong>Indústria, fornecedores e marcas</strong>: a reforma incentiva ou desincentiva o D2C? Três cenários para a desintermediação;</li>
+<li>Mergulho na <strong>camada de software</strong>: ERPs, hubs de integração e tax tech como o trade de "picks and shovels" da reforma;</li>
+<li>Cinco hipóteses testáveis sobre a configuração de mercado do e-commerce pós-reforma;</li>
+<li><strong>Score de Preparo para a Reforma</strong> proprietário ranqueando 11 ecossistemas de plataforma;</li>
+<li>Análise de cenários: sensibilidade de GMV em risco, impactos de preço por categoria e calendário de gatilhos 2026-2033.</li>
 </ul>
 </div>
 
-> **Scope note.** This is an independent thematic research piece prepared in sell-side format for discussion purposes. Quantitative exhibits marked "our estimates" are illustrative reconstructions built from public data and stated assumptions; they are not audited forecasts, and this document is not investment advice or an offer of securities.
+> **Nota de escopo.** Este é um trabalho de research temático independente, preparado em formato sell-side para fins de discussão. Os quadros marcados como "nossas estimativas" são reconstruções ilustrativas a partir de dados públicos e premissas declaradas; não são projeções auditadas, e este documento não constitui recomendação de investimento nem oferta de valores mobiliários.
 
 <div class="pagebreak"></div>
 
-# Key Takeaways in Charts
+# Principais Conclusões em Gráficos
 
-Brazil is replacing the most complex consumption tax system on Earth with one of the most modern — and doing it live, over eight years, underneath a R$380bn e-commerce market. These six charts summarize what we believe is coming down the pike:
+O Brasil está substituindo o sistema de tributos sobre consumo mais complexo do planeta por um dos mais modernos — e fazendo isso ao vivo, ao longo de oito anos, debaixo de um mercado de e-commerce de R$380 bi. Estes seis gráficos resumem o que acreditamos que vem pela frente:
 
-**Complexity Compression.** Brazilian firms spend ~1,501 hours/year complying with taxes — 6.4x the world average. The reform attacks exactly the layer (ICMS-ST, DIFAL, 5,570 municipal ISS codes) where e-commerce pain is concentrated.
+**Compressão de Complexidade.** Empresas brasileiras gastam ~1.501 horas/ano com obrigações tributárias — 6,4x a média mundial. A reforma ataca exatamente a camada (ICMS-ST, DIFAL, 5.570 legislações municipais de ISS) onde a dor do e-commerce se concentra.
 
-![Figure 1 — Hours per year complying with taxes](figures/fig01_compliance_hours.png)
+![Figura 1 — Horas por ano com obrigações tributárias](figures/fig01_compliance_hours.png)
 
-*Source: World Bank Doing Business (2020), our compilation*
+*Fonte: Banco Mundial, Doing Business (2020), nossa compilação*
 
-**An Eight-Year Live Migration.** 2026 is the test year (CBS 0.9% + IBS 0.1% reported on every e-invoice); 2027 kills PIS/Cofins and brings split payment; 2029-2032 phases ICMS/ISS down 10p.p. a year; 2033 completes the switch.
+**Uma Migração ao Vivo de Oito Anos.** 2026 é o ano-teste (CBS 0,9% + IBS 0,1% destacados em toda nota fiscal eletrônica); 2027 extingue PIS/Cofins e traz o split payment; 2029-2032 reduz ICMS/ISS em 10 p.p. ao ano; 2033 completa a virada.
 
-![Figure 2 — Transition timeline](figures/fig02_transition_timeline.png)
+![Figura 2 — Cronograma da transição](figures/fig02_transition_timeline.png)
 
-*Source: EC 132/2023, LC 214/2025, our illustration*
+*Fonte: EC 132/2023, LC 214/2025, nossa ilustração*
 
-**The World's Highest Headline VAT.** At a ~28% combined reference rate, Brazil's dual VAT would top the global league table — making credit recovery, regime choice and compliance quality the new margin battlegrounds.
+**O Maior IVA Nominal do Mundo.** Com alíquota de referência combinada de ~28%, o IVA dual brasileiro lideraria o ranking global — fazendo de recuperação de créditos, escolha de regime e qualidade de compliance os novos campos de batalha de margem.
 
-![Figure 3 — VAT rates around the world](figures/fig03_vat_rates_world.png)
+![Figura 3 — Alíquotas de IVA no mundo](figures/fig03_vat_rates_world.png)
 
-*Source: OECD, Ministério da Fazenda estimates, our compilation*
+*Fonte: OCDE, estimativas do Ministério da Fazenda, nossa compilação*
 
-**Split Payment Ends the Tax Float.** From 2027, the tax slice of each transaction can be carved out at payment settlement — removing an average ~38 days of tax float that today quietly funds seller working capital.
+**O Split Payment Acaba com o Float Tributário.** A partir de 2027, a fatia de imposto de cada transação pode ser separada na liquidação do pagamento — eliminando em média ~38 dias de float que hoje financiam silenciosamente o capital de giro dos sellers.
 
-![Figure 4 — Split payment mechanics](figures/fig09_split_payment.png)
+![Figura 4 — Mecânica do split payment](figures/fig09_split_payment.png)
 
-*Source: LC 214/2025 (arts. 31-35), Receita Federal guidance, our illustration*
+*Fonte: LC 214/2025 (arts. 31-35), orientações da Receita Federal, nossa ilustração*
 
-**The B2B Credit Gap Will Re-Sort the Seller Base.** A regular-regime (or Simples-hybrid) seller passes R$28 of credit per R$100 sale to a business buyer; a Simples seller inside the DAS passes a fraction; an MEI passes none. B2B-exposed sellers must choose between competitiveness and simplicity in September 2026.
+**O Gap de Crédito B2B Vai Reordenar a Base de Sellers.** Um seller do regime regular (ou do Simples híbrido) repassa R$28 de crédito por R$100 de venda a um comprador PJ; um seller do Simples dentro do DAS repassa uma fração; um MEI, nada. Sellers expostos a B2B terão que escolher entre competitividade e simplicidade em setembro de 2026.
 
-![Figure 5 — The B2B credit gap](figures/fig11_credit_gap.png)
+![Figura 5 — O gap de crédito B2B](figures/fig11_credit_gap.png)
 
-*Source: LC 214/2025, our estimates*
+*Fonte: LC 214/2025, nossas estimativas*
 
-**Exposure ≠ Readiness.** Our framework separates platforms whose seller mix, category tilt and cross-border reliance put them in the reform's path from those whose fintech rails and compliance scale let them monetize it.
+**Exposição ≠ Preparo.** Nosso framework separa plataformas cujo mix de sellers, inclinação de categoria e dependência de cross-border as colocam no caminho da reforma daquelas cujos trilhos fintech e escala de compliance permitem monetizá-la.
 
-![Figure 6 — Exposure vs. Readiness matrix](figures/fig18_matrix.png)
+![Figura 6 — Matriz Exposição vs. Preparo](figures/fig18_matrix.png)
 
-*Source: Our estimates and framework*
+*Fonte: nossas estimativas e framework*
 
 <div class="pagebreak"></div>
 
-# Executive Summary
+# Sumário Executivo
 
-Brazil's consumption tax reform is the country's largest microeconomic policy change since the Real Plan — and we believe equity markets are still pricing it mostly as a macro story (GDP uplift, lower litigation) rather than as what it also is: **a forced re-architecture of how online commerce is priced, settled, financed and policed.** Our core thesis is that the reform's plumbing — split payment, platform co-liability, the destination principle, and full input crediting — lands disproportionately on marketplaces, because marketplaces are where Brazil's tax informality, regime arbitrage and logistics distortions concentrated over the last decade.
+A reforma tributária do consumo é a maior mudança de política microeconômica do Brasil desde o Plano Real — e acreditamos que o mercado ainda a precifica majoritariamente como história macro (ganho de PIB, menos litígio) e não como o que ela também é: **uma re-arquitetura forçada de como o comércio on-line é precificado, liquidado, financiado e fiscalizado.** Nossa tese central é que o encanamento da reforma — split payment, corresponsabilidade das plataformas, princípio do destino e crédito integral — recai desproporcionalmente sobre os marketplaces, porque foi nos marketplaces que a informalidade tributária, a arbitragem de regimes e as distorções logísticas do Brasil se concentraram na última década.
 
-### Key Findings and Why This Matters Now
+### Principais Conclusões e Por Que Isso Importa Agora
 
-1. **The compliance perimeter moves from seller to platform.** LC 214/2025 (arts. 22 et seq., as adjusted by LC 227/2026) makes digital platforms *substitutes* for foreign suppliers' IBS/CBS and *jointly liable* for domestic sellers that fail to issue e-invoices or register as taxpayers. In practice, the marketplace becomes an enforcement arm of the tax authority — and undocumented sellers become a balance-sheet risk platforms will not carry. We expect platform-driven seller purges and forced-formalization waves through 2027-2029, analogous to (but broader than) Mercado Livre's and Shopee's CNPJ-tightening cycles of 2024-25.
+1. **O perímetro de compliance migra do seller para a plataforma.** A LC 214/2025 (arts. 22 e seguintes, ajustados pela LC 227/2026) torna as plataformas digitais *substitutas* do IBS/CBS de fornecedores estrangeiros e *solidariamente responsáveis* por sellers nacionais que deixem de emitir documento fiscal ou de se registrar como contribuintes. Na prática, o marketplace vira braço de enforcement do fisco — e o seller sem documentação vira risco de balanço que as plataformas não vão carregar. Esperamos ondas de expurgo de sellers e formalização forçada ao longo de 2027-2029, análogas (mas mais amplas) aos ciclos de aperto de CNPJ do Mercado Livre e da Shopee em 2024-25.
 
-2. **September 2026 is the first real P&L event.** That is the first election window for Simples Nacional sellers to adopt the "hybrid" regime (IBS/CBS outside the DAS, with full debit/credit) effective January 2027. For the ~80% of marketplace sellers we estimate are inside Simples/MEI, this is a genuine fork: stay simple and lose B2B competitiveness and input credits, or go hybrid and absorb the full ~28% mechanics with compliance costs to match. Most B2C long-tail sellers will stay; most B2B-exposed and resale-heavy sellers should switch — and many will discover mid-transition that they priced it wrong.
+2. **Setembro de 2026 é o primeiro evento de P&L com data marcada.** É a primeira janela para sellers do Simples Nacional optarem pelo regime "híbrido" (IBS/CBS fora do DAS, com débito e crédito integrais), com efeitos a partir de janeiro de 2027. Para os ~80% dos sellers de marketplace que estimamos estar no Simples/MEI, é uma bifurcação real: permanecer simples e perder competitividade B2B e créditos de insumos, ou ir ao híbrido e absorver a mecânica integral de ~28% com os custos de compliance correspondentes. A maioria da cauda longa B2C vai ficar; a maioria dos sellers expostos a B2B e revenda intensiva deveria migrar — e muitos vão descobrir no meio da transição que precificaram errado.
 
-3. **Split payment is a working capital event disguised as a payments feature.** We estimate the tax float embedded in today's monthly settlement cycle is worth ~38 days on ~28% of the ticket — roughly **2.9% of annualized sales in working capital** that exits the seller ecosystem as split payment scales from 2027 (Pix/boleto first, cards later). The natural refinancing counterparties are the platforms' own credit arms (Mercado Crédito, Shopee/SeaMoney, Magalu's fintech), converting a seller pain point into platform monetization.
+3. **O split payment é um evento de capital de giro disfarçado de funcionalidade de pagamento.** Estimamos que o float tributário embutido no ciclo mensal de recolhimento vale ~38 dias sobre ~28% do tíquete — aproximadamente **2,9% das vendas anualizadas em capital de giro** que sai do ecossistema de sellers conforme o split payment escala a partir de 2027 (Pix/boleto primeiro, cartões depois). As contrapartes naturais desse refinanciamento são os braços de crédito das próprias plataformas (Mercado Crédito, SeaMoney, fintech do Magalu), convertendo uma dor do seller em monetização da plataforma.
 
-4. **The take-rate wedge quietly raises the cost of selling online for small sellers.** Marketplace commissions and ad products become subject to the full ~28% IBS/CBS. Regular-regime sellers credit it back (neutral); Simples/MEI sellers cannot. Holding headline commissions constant, we estimate the *effective* cost of a 16% commission rises from ~16% to ~18% of GMV for non-crediting sellers — a ~4p.p. wedge vs. crediting sellers that platforms will have to manage via pricing, rebates or seller-mix policy.
+4. **A cunha no take rate eleva silenciosamente o custo de vender on-line para o pequeno seller.** Comissões e produtos de ads dos marketplaces passam a carregar IBS/CBS integral de ~28%. Sellers do regime regular creditam de volta (neutro); sellers do Simples/MEI, não. Mantida a comissão nominal, estimamos que o custo *efetivo* de uma comissão de 16% sobe de ~16% para ~18% do GMV para sellers sem crédito — uma cunha de ~4 p.p. vs. sellers que creditam, que as plataformas terão de administrar via preço, rebates ou política de mix de sellers.
 
-5. **Logistics geography gets re-drawn.** The destination principle plus the 2029-2032 phase-out of ICMS incentives ends the era of tax-optimized DC placement (Espírito Santo/Santa Catarina import benefits, Minas Gerais ST regimes). Fulfillment location decisions revert to freight-and-service-level economics — favoring whoever has the densest physical network: Mercado Libre, Amazon, Magalu.
+5. **A geografia logística será redesenhada.** O princípio do destino somado ao phase-out dos incentivos de ICMS em 2029-2032 encerra a era do CD alocado por imposto (benefícios de importação do Espírito Santo/Santa Catarina, regimes de ST de Minas Gerais). A decisão de localização de fulfillment volta a ser frete e nível de serviço — favorecendo quem tem a malha física mais densa: Mercado Livre, Amazon, Magalu.
 
-6. **The software layer is the cleanest winner.** Every CNPJ that sells online must re-implement tax logic across e-invoicing (IBS/CBS fields mandatory since January 2026), ERP, pricing and reconciliation — twice (2027 federal switch, 2029-2033 state/municipal ramp). We size the reform-driven incremental tax-tech spend at **R$4-5bn/year by 2030** on a base of ~R$8bn, with integration hubs (Bling/LWSA, Tiny/Olist, Omie) and tax engines (Systax, Avalara, Sovos, Thomson Reuters) capturing recurring, churn-resistant revenue.
+6. **Para a indústria e as marcas, a reforma derruba as barreiras tributárias ao D2C.** Fim do IPI "preso" na manufatura, fim da ST (que fazia da indústria a coletora antecipada da cadeia), fim do DIFAL e crédito integral sobre custos de canal (frete, ads, comissões) tornam o canal direto estruturalmente mais barato — estimamos queda de ~5 p.p. no custo de servir do brand.com vs. ~2 p.p. na rota distribuidor-varejo. Avaliamos três cenários (Parte VI): aceleração D2C, oficialização híbrida do canal e recuo ao B2B — com a desintermediação parcial do atacado/distribuição "fiscal" como consequência comum aos três.
 
-### Investment Implications
+7. **A camada de software é o vencedor mais limpo.** Todo CNPJ que vende on-line precisa reimplementar sua lógica tributária em nota fiscal (campos IBS/CBS obrigatórios desde janeiro de 2026), ERP, precificação e conciliação — duas vezes (virada federal de 2027, rampa estadual/municipal de 2029-2033). Dimensionamos o gasto incremental de tax-tech em **R$4-5 bi/ano até 2030** sobre uma base de ~R$8 bi, com hubs de integração (Bling/LWSA, Tiny/Olist, Omie) e motores fiscais (Systax, Avalara, Sovos, Thomson Reuters) capturando receita recorrente e resistente a churn.
 
-- **Relative winners.** *Mercado Libre*: compliance scale, captive fintech to refinance the float, fiscal services as a new seller-monetization layer, and share gains from long-tail shakeout. *Amazon Brazil* and *Magalu*: similar direction, smaller fintech capture. *Software/tax-tech complex* (LWSA/Bling, TOTVS, Olist/Tiny, Omie, VTEX, tax engines): demand is mandated by law, not by the cycle.
-- **Structurally challenged.** Platforms whose GMV skews to unregistered or Simples-fragile sellers and to cross-border flows now taxed at full rates — *Shopee's long tail, Shein, AliExpress/Temu, TikTok Shop's nascent seller base* — face higher friction, substitute liability on imports, and rising landed prices. They are not disrupted out of the market, but their cost-of-doing-business converges up toward incumbents'.
-- **The catalysts have dates.** Mandatory IBS/CBS e-invoice fields (Jan-26, live), Simples hybrid window (Sep-26), CBS at full rate + split payment opt-in (Jan-27), IBS ramp (Jan-29), cards in split payment (~2030-31), ICMS/ISS extinction (Jan-33). We lay out the full trigger calendar on the final pages.
+### Implicações de Investimento
 
-We are, deliberately, more interested in the *plumbing* than the *headline rate*. The headline rate tells you what Brazil pays; the plumbing decides **who collects, who finances, who polices — and therefore who wins**. The next ~50 pages work through that plumbing layer by layer: the reform itself, the marketplace nexus, sellers, platforms, software, and the market structure that falls out the other side.
+- **Vencedores relativos.** *Mercado Livre*: escala de compliance, fintech cativa para refinanciar o float, serviços fiscais como nova camada de monetização de sellers e ganho de share com o sacudida da cauda longa. *Amazon Brasil* e *Magalu*: mesma direção, menor captura fintech. *Complexo de software/tax-tech* (LWSA/Bling, TOTVS, Olist/Tiny, Omie, VTEX, motores fiscais): demanda mandatória por lei, não pelo ciclo.
+- **Estruturalmente desafiados.** Plataformas cujo GMV se inclina a sellers não registrados ou frágeis no Simples e a fluxos cross-border agora tributados em alíquota cheia — *cauda longa da Shopee, Shein, AliExpress/Temu, base nascente do TikTok Shop* — enfrentam mais fricção, substituição tributária nas importações e preços desembarcados em alta. Não são expulsas do mercado, mas seu custo de operar converge para cima, em direção ao dos incumbentes.
+- **Os catalisadores têm data.** Campos IBS/CBS obrigatórios na NF-e (jan-26, em vigor), janela do Simples híbrido (set-26), CBS cheia + split payment opt-in (jan-27), rampa do IBS (jan-29), cartões no split (~2030-31), extinção de ICMS/ISS (jan-33). O calendário completo de gatilhos está nas páginas finais.
+
+Estamos, deliberadamente, mais interessados no *encanamento* do que na *alíquota de manchete*. A alíquota diz quanto o Brasil paga; o encanamento decide **quem recolhe, quem financia, quem fiscaliza — e, portanto, quem ganha**. As próximas ~50 páginas percorrem esse encanamento camada por camada: a reforma em si, o nexo com os marketplaces, os sellers, as plataformas, a indústria, o software e a estrutura de mercado que emerge do outro lado.

@@ -1,144 +1,147 @@
 <div class="pagebreak"></div>
 
-# Part VI — Market Configuration: Five Hypotheses for Post-Reform E-commerce
+# Parte VII — Configuração de Mercado: Cinco Hipóteses para o E-commerce Pós-Reforma
 
-We close the analytical core with five testable hypotheses about how the Brazilian e-commerce ecosystem reconfigures through 2033, with the evidence that would confirm or refute each.
+Fechamos o núcleo analítico com cinco hipóteses testáveis sobre como o ecossistema de e-commerce brasileiro se reconfigura até 2033, com as evidências que confirmariam ou refutariam cada uma.
 
-## H1. Concentration accelerates: the top-3 platforms exit the transition with 60%+ of GMV (vs. ~55% today)
+## H1. A concentração acelera: as três maiores plataformas saem da transição com 60%+ do GMV (vs. ~55% hoje)
 
-Every mechanism in this report — compliance fixed costs, the wedge-conversion game, float refinancing, liability-driven onboarding — has increasing returns to scale. The reform effectively **raises the minimum efficient scale of operating a marketplace in Brazil**. Watch: marketplace shutdowns/retrenchments among sub-5%-share players in 2027-29; seller-base disclosure gaps; M&A of distressed marketplaces' seller books.
+Todos os mecanismos deste relatório — custos fixos de compliance, o jogo de conversão da cunha, refinanciamento do float, onboarding orientado por responsabilidade — têm retornos crescentes de escala. A reforma, na prática, **eleva a escala mínima eficiente de operar um marketplace no Brasil**. Monitorar: encerramentos/encolhimentos de marketplaces entre players com menos de 5% de share em 2027-29; lacunas de divulgação de base de sellers; M&A de carteiras de sellers de marketplaces em dificuldade.
 
-## H2. A formalization shock shaves 1-2% off measured GMV growth in 2027-2029, then returns it with interest
+## H2. Um choque de formalização tira 1-2% do crescimento medido do GMV em 2027-2029, e devolve com juros depois
 
-We estimate **R$25-40bn of long-tail GMV sits in the at-risk cohort** (informal + fragile-Simples sellers in arbitrage-dependent categories). The net GMV effect depends on how much demand is recaptured by compliant sellers and 1P:
+Estimamos que **R$25-40 bi de GMV de cauda longa está na coorte em risco** (sellers informais + frágeis no Simples em categorias dependentes de arbitragem). O efeito líquido no GMV depende de quanto da demanda é recapturada por sellers conformes e pelo 1P:
 
-![Figure 24 — Net GMV impact under formalization shock scenarios](figures/fig19_gmv_sensitivity.png)
+![Figura 28 — Impacto líquido no GMV sob cenários de choque de formalização](figures/fig19_gmv_sensitivity.png)
 
-*Source: our estimates. Reading: long tail ≈30% of marketplace GMV; e.g., 15% of it disrupted with 75% recapture ⇒ ~-1.1% net GMV.*
+*Fonte: nossas estimativas. Leitura: cauda longa ≈30% do GMV de marketplace; p.ex., 15% dela disrompida com recaptura de 75% ⇒ ~-1,1% de GMV líquido.*
 
-Our base case is the middle of the grid: **-0.5 to -1.5% of total GMV in the shock window** — visible in platform cohort data, mostly invisible in headline market growth of ~12-15%. Post-2030, formalized commerce grows *faster* (credit access, B2B unlock, advertising-able sellers). Watch: active-seller counts diverging from GMV; long-tail category price inflation.
+Nosso cenário-base é o meio da grade: **-0,5 a -1,5% do GMV total na janela do choque** — visível nos dados de coorte das plataformas, quase invisível no crescimento de manchete de ~12-15%. Depois de 2030, o comércio formalizado cresce *mais rápido* (acesso a crédito, destravamento do B2B, sellers aptos a anunciar). Monitorar: contagem de sellers ativos divergindo do GMV; inflação de preços nas categorias de cauda longa.
 
-## H3. Relative prices move: goods deflate, services/digital inflate, and the online/offline tax gap closes to ~zero
+## H3. Os preços relativos se movem: bens deflacionam, serviços/digitais inflacionam, e o gap tributário on-line/off-line fecha a ~zero
 
-![Figure 25 — Estimated steady-state consumer price impact by category](figures/fig15_price_impact.png)
+![Figura 29 — Impacto estimado de preço ao consumidor por categoria em regime permanente](figures/fig15_price_impact.png)
 
-*Source: our estimates; full-rate (2033) steady state vs. today, holding margins constant. Books shown at statutory effect of losing immunity under reduced-rate treatment.*
+*Fonte: nossas estimativas; regime pleno (2033) vs. hoje, margens constantes. Livros mostrados pelo efeito estatutário de perder a imunidade sob tratamento de alíquota reduzida.*
 
-The reform is approximately revenue-neutral *in aggregate* but not *by category*: goods sold by compliant regular-regime chains get cheaper (cumulativity + ST removal), services and digital goods get dearer, and the informality discount disappears. Critically, **e-commerce loses its residual tax-shaped price advantage over organized brick-and-mortar — and vice versa**: the playing field levels in both directions, leaving logistics, assortment and capital cost as the only games in town. Watch: IPCA online vs. offline goods sub-indices from 2027; service-heavy platform ARPU repricing.
+A reforma é aproximadamente neutra em arrecadação *no agregado*, mas não *por categoria*: bens vendidos por redes conformes do regime regular ficam mais baratos (fim de cumulatividade + ST), serviços e bens digitais encarecem, e o desconto da informalidade desaparece. Criticamente, **o e-commerce perde sua vantagem residual de preço com formato de imposto sobre o varejo físico organizado — e vice-versa**: o campo nivela nos dois sentidos, deixando logística, sortimento e custo de capital como os únicos jogos da cidade. Monitorar: subíndices do IPCA de bens on-line vs. off-line a partir de 2027; repricing de ARPU das plataformas pesadas em serviços.
 
-## H4. Cross-border re-rates from "tax story" to "logistics story" — and stabilizes near current share
+## H4. O cross-border muda de "história de imposto" para "história de logística" — e estabiliza perto do share atual
 
-With platforms as substitute taxpayers and full IBS/CBS on imports, the all-in tax gap between a Shenzhen parcel and a São Paulo seller converges toward freight-and-time differences by 2033. We expect cross-border share to plateau at ~18-22% (vs. ~20% today) rather than collapse: the 2024 taxation round demonstrated demand resilience (Figure 13), and Shein/Shopee local-seller pivots internalize the new rules. Watch: localization announcements; landed-price parity studies; Remessa Conforme volume data.
+Com plataformas como substitutas tributárias e IBS/CBS integral nas importações, o gap tributário all-in entre uma encomenda de Shenzhen e um seller de São Paulo converge para diferenças de frete e prazo até 2033. Esperamos que o share do cross-border platôe em ~18-22% (vs. ~20% hoje) em vez de desabar: a rodada de tributação de 2024 demonstrou resiliência de demanda (Figura 13), e os pivôs de seller local de Shein/Shopee internalizam as novas regras. Monitorar: anúncios de localização; estudos de paridade de preço desembarcado; dados de volume do Remessa Conforme.
 
-## H5. B2B e-commerce is the sleeper growth pocket of the late transition
+## H5. O e-commerce B2B é o bolsão de crescimento adormecido do fim da transição
 
-Full crediting makes every formally invoiced B2B purchase a tax asset; split payment makes credits trustworthy; the hybrid regime pulls Simples suppliers into the credit chain. Brazil's B2B online penetration (single digits) lags B2C badly — we expect that gap to close meaningfully in 2029-2033, benefiting B2B marketplaces, procurement SaaS and the distribution arms of large platforms (MELI's CBT/supplies initiatives, Amazon Business). Watch: B2B GMV disclosures; hybrid-regime adoption rates published by Receita/CGIBS.
+O crédito integral torna cada compra B2B formalmente documentada um ativo tributário; o split payment torna os créditos confiáveis; o regime híbrido puxa fornecedores do Simples para a cadeia de crédito. A penetração on-line do B2B brasileiro (um dígito) está muito atrás do B2C — esperamos que esse gap feche de forma relevante em 2029-2033, beneficiando marketplaces B2B, SaaS de procurement e os braços de distribuição das grandes plataformas (iniciativas de supplies do MELI, Amazon Business). Monitorar: divulgações de GMV B2B; taxas de adoção do regime híbrido publicadas por Receita/CGIBS.
 
 <div class="pagebreak"></div>
 
-# Part VII — Our Reform Readiness Score: Ranking the Platform Ecosystems
+# Parte VIII — Nosso Score de Preparo para a Reforma: Ranqueando os Ecossistemas de Plataforma
 
-## 7.1 Methodology
+## 8.1 Metodologia
 
-In the spirit of our TikTok Readiness framework, we score 11 platform ecosystems on two proprietary axes — **Reform Exposure** (how directly the reform's mechanisms hit the platform's current model) and **Reform Readiness** (the assets available to absorb or monetize them). Scores are 0-10, built bottom-up from the sub-factors below, weighted as shown; inputs combine public data (seller-mix proxies, category mix, cross-border share, fintech penetration) and our qualitative assessment. The framework is judgmental by construction — we publish the weights so readers can disagree in an organized way.
+No espírito do nosso framework de TikTok Readiness, pontuamos 11 ecossistemas de plataforma em dois eixos proprietários — **Exposição à Reforma** (quão diretamente os mecanismos da reforma atingem o modelo atual da plataforma) e **Preparo para a Reforma** (os ativos disponíveis para absorvê-los ou monetizá-los). Os scores vão de 0 a 10, construídos bottom-up a partir dos subfatores abaixo, com os pesos indicados; os insumos combinam dados públicos (proxies de mix de sellers, mix de categorias, share de cross-border, penetração fintech) e nossa avaliação qualitativa. O framework é julgamental por construção — publicamos os pesos para que o leitor possa discordar de forma organizada.
 
-**Figure 26 — Reform Readiness Score: composition**
+**Figura 30 — Composição do Score de Preparo para a Reforma**
 
-| Axis (50/50) | Sub-factor | Weight | What we measure |
+| Eixo (50/50) | Subfator | Peso | O que medimos |
 |---|---|---|---|
-| **Exposure** | Seller-mix fragility | 20% | Share of GMV from Simples/MEI/informal sellers (wedge + formalization risk) |
-| | Cross-border reliance | 10% | Share of GMV under substitute-taxpayer rules |
-| | Category arbitrage risk | 10% | GMV in categories whose long-tail economics depended on ST quirks/informality |
-| | Services/digital revenue tilt | 10% | Own-revenue exposure to the services repricing |
-| **Readiness** | Payment/fintech rails | 15% | Native capacity to orchestrate split payment and refinance the float |
-| | Seller fiscal services | 15% | Invoice issuance, regime tooling, compliance SaaS — built, bought or bundled |
-| | Compliance scale & data | 10% | Fixed-cost absorption; regime-intelligence datasets; regulatory track record |
-| | 1P optionality | 10% | Ability to substitute purged long-tail GMV with first-party supply |
+| **Exposição** | Fragilidade do mix de sellers | 20% | Share do GMV vindo de sellers Simples/MEI/informais (risco de cunha + formalização) |
+| | Dependência de cross-border | 10% | Share do GMV sob as regras de substituição tributária |
+| | Risco de arbitragem de categoria | 10% | GMV em categorias cuja economia de cauda longa dependia de ST/informalidade |
+| | Inclinação a receita de serviços/digital | 10% | Exposição da receita própria ao repricing de serviços |
+| **Preparo** | Trilhos de pagamento/fintech | 15% | Capacidade nativa de orquestrar o split payment e refinanciar o float |
+| | Serviços fiscais ao seller | 15% | Emissão de nota, ferramentas de regime, SaaS de compliance — construídos, comprados ou empacotados |
+| | Escala de compliance e dados | 10% | Absorção de custo fixo; datasets de inteligência de regime; histórico regulatório |
+| | Opcionalidade de 1P | 10% | Capacidade de substituir GMV de cauda longa expurgado por oferta própria |
 
-*Source: our framework*
+*Fonte: nosso framework*
 
-## 7.2 Rankings and findings
+## 8.2 Rankings e conclusões
 
-![Figure 27 — Reform Readiness Score ranking](figures/fig24_readiness_ranking.png)
+![Figura 31 — Ranking do Score de Preparo para a Reforma](figures/fig24_readiness_ranking.png)
 
-*Source: our estimates*
+*Fonte: nossas estimativas*
 
-The ranking (and the matrix in Figure 6) tells a consistent story:
+O ranking (e a matriz da Figura 6) conta uma história consistente:
 
-- **Mercado Libre (8.6)** is the only player scoring above 8: maximal readiness (Pago + Crédito + data) against moderate exposure. The reform functions as a moat-deepening event.
-- **Amazon BR (7.7) and Magalu (7.5)** cluster next — high readiness, below-average exposure, different constraints (fintech depth vs. balance sheet).
-- **The Nuvemshop/DTC ecosystem (6.4)** and **B2B marketplaces (6.0)** screen better than the market intuits: their sellers are disproportionately invoice-native, and crediting favors organized B2B.
-- **Shopee (6.2)** is the pivotal swing case: highest exposure among scaled players, meaningful readiness via SeaMoney. Its 2026-28 seller-policy choices will decide whether H1's concentration accrues mostly to MELI or is shared.
-- **Shein (4.9), TikTok Shop (4.5), AliExpress/Temu (3.9)** anchor the challenged tail: high exposure, thin local fiscal infrastructure. **Americanas (4.2) and Casas Bahia (5.3)** are challenged for the opposite reason — modest exposure but limited capacity to monetize compliance.
+- **Mercado Livre (8,6)** é o único player acima de 8: preparo máximo (Pago + Crédito + dados) contra exposição moderada. A reforma funciona como evento de aprofundamento de fosso.
+- **Amazon BR (7,7) e Magalu (7,5)** vêm em seguida — alto preparo, exposição abaixo da média, restrições diferentes (profundidade fintech vs. balanço).
+- **O ecossistema Nuvemshop/DTC (6,4)** e os **marketplaces B2B (6,0)** aparecem melhor do que a intuição do mercado: seus sellers são desproporcionalmente nativos de nota, e o crédito favorece o B2B organizado.
+- **Shopee (6,2)** é o caso pendular: a maior exposição entre players de escala, preparo relevante via SeaMoney. Suas escolhas de política de sellers em 2026-28 decidirão se a concentração da H1 acumula sobretudo no MELI ou é compartilhada.
+- **Shein (4,9), TikTok Shop (4,5), AliExpress/Temu (3,9)** ancoram a cauda desafiada: alta exposição, infraestrutura fiscal local rasa. **Americanas (4,2) e Casas Bahia (5,3)** são desafiadas pela razão oposta — exposição modesta, mas capacidade limitada de monetizar compliance.
 
-We stress the obvious caveat: readiness can be *bought* (fiscal-SaaS M&A, PSP partnerships), and exposure can be *managed* (seller-mix policy). This is a 2026 snapshot of an eight-year game — we intend to refresh it annually as disclosure improves.
-
-<div class="pagebreak"></div>
-
-# Part VIII — What Could Go Wrong (With the Thesis, and With the Reform)
-
-**1. Rate creep and the 2031 review.** Every exemption added in regulation pushes the reference rate up (26.5% → ~28% already). A headline rate drifting toward 30% would sharpen the services shock and the political backlash — though the constitutional review clause caps aggregate burden at the 2024 baseline, the *composition* can still surprise.
-
-**2. Split payment is a technology bet that could slip.** The 2027 start is opt-in precisely because readiness across hundreds of PSPs is unproven. A multi-year slippage would delay the float shock and the credit-integrity loop — *negative* for the platform-fintech thesis, *positive* for sellers' working capital. Watch the Receita/CGIBS joint acts defining the phase-in.
-
-**3. Transition-era litigation.** Dual systems multiply edge cases: credit carryovers from old ICMS balances (a R$100bn+ stock), ST true-ups, benefit-fund disputes. The reform reduces litigation *eventually*; 2027-2033 could see a litigation *hump* that keeps compliance costs elevated and timelines noisy.
-
-**4. Political reversibility at the edges.** Extinction of ICMS/ISS is constitutional and hard to reverse, but rates, carve-outs, Simples parameters and platform-liability drafting are complementary-law material — amendable by any future Congress. LC 227/2026's softening of platform liability shows the lobby channel works in both directions.
-
-**5. Informality is adaptive.** Enforcement closes channels; it does not abolish arbitrage. Social-commerce checkout-evasion (closing sales off-platform via Pix), CPF fragmentation under the nano threshold, and gray-market logistics will all be tested at scale. If evasion migrates rather than dies, the formalization dividend (H2's recovery leg) underdelivers.
-
-**6. Macro interference.** The transition years overlap with election cycles (2026, 2030) and whatever rate environment Brazil carries. A consumption downturn during the 2027-29 shock window would make reform effects hard to distinguish from cyclical ones — for companies and for investors reading cohort data.
-
-**7. Our estimates are estimates.** Seller-mix splits, wedge math, float days and GMV-at-risk are reconstructions from public data with stated assumptions, not disclosures. We are confident in signs and orders of magnitude; precise levels will be wrong in interesting ways.
+Frisamos a ressalva óbvia: preparo pode ser *comprado* (M&A de SaaS fiscal, parcerias com PSPs) e exposição pode ser *administrada* (política de mix de sellers). Esta é uma fotografia de 2026 de um jogo de oito anos — pretendemos atualizá-la anualmente conforme a divulgação melhore.
 
 <div class="pagebreak"></div>
 
-# Conclusion: Watch the Plumbing, Not the Headline
+# Parte IX — O Que Pode Dar Errado (com a Tese, e com a Reforma)
 
-Thirty years of failed reform attempts taught Brazilian investors to ignore tax reform headlines. That reflex is now a liability. The reform is law, regulated, funded, staffed — and running in production since January 2026 on every electronic invoice in the country. For e-commerce specifically, it is not a macro backdrop but a **dated sequence of microeconomic events**: a seller-regime election in September 2026, a federal rate switch and the start of split payment in January 2027, a four-year unwind of the fiscal geography that shaped Brazilian logistics, and a finish line in 2033 at which the marketplace ecosystem will have been re-sorted by a single variable that never used to matter: **who turns compliance into infrastructure**.
+**1. Deslizamento de alíquota e a revisão de 2031.** Cada exceção adicionada na regulamentação empurra a alíquota de referência para cima (26,5% → ~28% até aqui). Uma alíquota de manchete derivando rumo a 30% afiaria o choque dos serviços e a reação política — embora a trava constitucional de revisão limite a carga agregada ao patamar de 2024, a *composição* ainda pode surpreender.
 
-![Figure 28 — Investor trigger calendar, 2026-2033](figures/fig20_triggers.png)
+**2. O split payment é uma aposta tecnológica que pode atrasar.** O início em 2027 é opt-in justamente porque a prontidão de centenas de PSPs não está comprovada. Um atraso plurianual postergaria o choque do float e o ciclo de integridade do crédito — *negativo* para a tese de fintech de plataforma, *positivo* para o capital de giro dos sellers. Monitorar os atos conjuntos Receita/CGIBS que definem as fases.
 
-*Source: our compilation*
+**3. Litígio da era de transição.** Sistemas duplos multiplicam casos de borda: aproveitamento de saldos credores do ICMS antigo (um estoque de R$100 bi+), acertos de ST, disputas do fundo de benefícios. A reforma reduz o litígio *no fim*; 2027-2033 pode ver uma *corcova* de litígio que mantém custos de compliance elevados e cronogramas ruidosos.
 
-Our bottom line, by constituency:
+**4. Reversibilidade política nas bordas.** A extinção de ICMS/ISS é constitucional e difícil de reverter, mas alíquotas, exceções, parâmetros do Simples e a redação da responsabilidade das plataformas são matéria de lei complementar — emendável por qualquer Congresso futuro. O abrandamento da responsabilidade das plataformas na LC 227/2026 mostra que o canal do lobby funciona nos dois sentidos.
 
-- **Sellers:** regular-regime goods resellers win; Simples B2C long tail gets squeezed at the edges (wedge, float, compliance) without a direct tax hike; B2B-exposed Simples sellers must go hybrid; informal sellers exit or formalize. Dispersion is the story.
-- **Platforms:** the reform raises the cost of being subscale and the return to being compliant-at-scale. MELI, Amazon and Magalu can convert the shock into monetization and share; Shopee can adapt at a price; cross-border and social-commerce models lose their structural tax tailwind.
-- **Software:** the cleanest, least path-dependent winner. Mandated demand, statutory deadlines, churn inversion, eight years of dual-system complexity.
-- **The market:** more concentrated, more formal, more B2B, with goods cheaper relative to services and the online/offline tax seam closed.
+**5. A informalidade é adaptativa.** Enforcement fecha canais; não abole a arbitragem. Evasão de checkout no social commerce (fechar a venda fora da plataforma via Pix), fragmentação de CPFs sob o teto nano e logística de mercado cinza serão testadas em escala. Se a evasão migrar em vez de morrer, o dividendo da formalização (a perna de recuperação da H2) entrega menos.
 
-The TikTok Shops of the world taught Brazilian retail that distribution can change overnight. The tax reform teaches the opposite lesson with equal force: **the rules underneath distribution can change on a published, unstoppable, eight-year schedule — and the time to model it was last year.** We hope this primer makes the modeling easier.
+**6. Interferência macro.** Os anos de transição se sobrepõem a ciclos eleitorais (2026, 2030) e ao ambiente de juros que o Brasil carregar. Uma desaceleração de consumo durante a janela de choque de 2027-29 tornaria os efeitos da reforma difíceis de distinguir dos cíclicos — para as companhias e para investidores lendo dados de coorte.
+
+**7. Nossas estimativas são estimativas.** Mix de regimes, matemática da cunha, dias de float e GMV em risco são reconstruções de dados públicos com premissas declaradas, não divulgações. Temos confiança nos sinais e nas ordens de grandeza; os níveis precisos estarão errados de maneiras interessantes.
 
 <div class="pagebreak"></div>
 
-# Appendix
+# Conclusão: Olhe o Encanamento, Não a Manchete
 
-## A. Glossary
+Trinta anos de tentativas fracassadas ensinaram o investidor brasileiro a ignorar manchetes de reforma tributária. Esse reflexo agora é um passivo. A reforma é lei, está regulamentada, financiada, com equipe — e rodando em produção desde janeiro de 2026 em cada nota fiscal eletrônica do país. Para o e-commerce especificamente, ela não é pano de fundo macro, e sim uma **sequência datada de eventos microeconômicos**: uma opção de regime de sellers em setembro de 2026, uma virada de alíquota federal e o início do split payment em janeiro de 2027, um desmonte de quatro anos da geografia fiscal que moldou a logística brasileira, e uma linha de chegada em 2033 na qual o ecossistema de marketplaces terá sido reordenado por uma única variável que nunca importou antes: **quem transforma compliance em infraestrutura**.
 
-| Term | Definition |
+![Figura 32 — Calendário de gatilhos para o investidor, 2026-2033](figures/fig20_triggers.png)
+
+*Fonte: nossa compilação*
+
+Nossa conclusão, por constituency:
+
+- **Sellers:** revendedores de bens do regime regular ganham; a cauda longa B2C do Simples é espremida nas bordas (cunha, float, compliance) sem aumento direto de imposto; sellers do Simples expostos a B2B precisam ir ao híbrido; informais saem ou se formalizam. Dispersão é a história.
+- **Plataformas:** a reforma eleva o custo de ser subescala e o retorno de ser conforme-em-escala. MELI, Amazon e Magalu podem converter o choque em monetização e share; a Shopee pode se adaptar a um preço; modelos cross-border e de social commerce perdem seu vento de cauda tributário estrutural.
+- **Indústria e marcas:** as barreiras tributárias ao canal direto caem; nos três cenários que avaliamos, o número de elos entre fábrica e consumidor diminui, com o D2C subindo de ~12% para ~18-20% das vendas on-line de marcas até 2033 — e com a flagship em marketplace como a rota direta de menor atrito. O perdedor estrutural é o atacado "fiscal", não o marketplace.
+- **Software:** o vencedor mais limpo e menos dependente de trajetória. Demanda mandatória, prazos legais, inversão de churn, oito anos de complexidade de sistema duplo.
+- **O mercado:** mais concentrado, mais formal, mais B2B, com bens mais baratos em relação a serviços e a costura tributária on-line/off-line fechada.
+
+Os TikTok Shops do mundo ensinaram ao varejo brasileiro que a distribuição pode mudar da noite para o dia. A reforma tributária ensina a lição oposta com a mesma força: **as regras debaixo da distribuição podem mudar em um cronograma publicado, imparável, de oito anos — e a hora de modelar isso era ontem.** Esperamos que este primer torne a modelagem mais fácil.
+
+<div class="pagebreak"></div>
+
+# Apêndice
+
+## A. Glossário
+
+| Termo | Definição |
 |---|---|
-| **EC 132/2023** | Constitutional amendment (Dec-2023) creating the dual-VAT framework |
-| **LC 214/2025** | First regulation (Jan-2025): institutes IBS, CBS, IS; platform liability; split payment; regimes |
-| **LC 227/2026** | Second regulation (Jan-2026, from PLP 108/2024): creates the IBS steering committee (CGIBS), administrative litigation rules, revenue distribution; adjusts platform-liability drafting |
-| **CBS** | Federal VAT (~9.3% reference), replaces PIS/Cofins/IPI from 2027 |
-| **IBS** | Shared state/municipal VAT (~18.7% reference), replaces ICMS/ISS over 2029-2033 |
-| **IS** | Selective (excise) tax on harmful goods, from 2027 |
-| **Split payment** | Segregation of the tax slice at payment settlement (LC 214 arts. 31+), opt-in from 2027 |
-| **ICMS-ST** | Old-system upfront ICMS collection on presumed margins (MVA); phases out with ICMS |
-| **DIFAL** | Interstate rate-differential mechanism for B2C shipments; extinguished with ICMS |
-| **Simples Nacional / DAS** | Simplified regime for firms ≤ R$4.8mn revenue; single monthly payment (DAS) |
-| **Hybrid Simples** | LC 214 option: IBS/CBS apurated outside the DAS at full rate with full credits; elected each September |
-| **MEI** | Micro-entrepreneur regime (≤ R$81k/yr) |
-| **Nanoentrepreneur** | Individual ≤ R$40.5k/yr — not an IBS/CBS taxpayer |
-| **CGIBS** | National IBS steering committee (states + municipalities), definitive under LC 227/2026 |
-| **Remessa Conforme** | Cross-border parcels compliance program; 20% duty ≤US$50 + ICMS since Aug-2024 |
-| **NT 2025.002** | E-invoice technical note adding IBS/CBS fields; layouts mandatory from Jan-2026 |
+| **EC 132/2023** | Emenda constitucional (dez-2023) que cria o arcabouço do IVA dual |
+| **LC 214/2025** | Primeira regulamentação (jan-2025): institui IBS, CBS e IS; responsabilidade das plataformas; split payment; regimes |
+| **LC 227/2026** | Segunda regulamentação (jan-2026, oriunda do PLP 108/2024): cria o Comitê Gestor do IBS (CGIBS), contencioso administrativo e distribuição da arrecadação; ajusta a redação da responsabilidade das plataformas |
+| **CBS** | IVA federal (~9,3% de referência), substitui PIS/Cofins/IPI a partir de 2027 |
+| **IBS** | IVA compartilhado estadual/municipal (~18,7% de referência), substitui ICMS/ISS em 2029-2033 |
+| **IS** | Imposto Seletivo (excise) sobre bens nocivos, a partir de 2027 |
+| **Split payment** | Segregação da fatia do imposto na liquidação do pagamento (LC 214 arts. 31+), opt-in a partir de 2027 |
+| **ICMS-ST** | Cobrança antecipada de ICMS do sistema antigo sobre margens presumidas (MVA); sai junto com o ICMS |
+| **DIFAL** | Mecanismo de diferencial de alíquota interestadual em remessas B2C; extinto com o ICMS |
+| **Simples Nacional / DAS** | Regime simplificado para empresas com receita ≤ R$4,8 mi; guia única mensal (DAS) |
+| **Simples híbrido** | Opção da LC 214: IBS/CBS apurados fora do DAS em alíquota cheia com crédito integral; opção a cada setembro |
+| **MEI** | Microempreendedor individual (≤ R$81 mil/ano) |
+| **Nanoempreendedor** | Pessoa física ≤ R$40,5 mil/ano — não é contribuinte de IBS/CBS |
+| **CGIBS** | Comitê Gestor nacional do IBS (estados + municípios), definitivo pela LC 227/2026 |
+| **Remessa Conforme** | Programa de conformidade de encomendas internacionais; 20% de imposto até US$50 + ICMS desde ago-2024 |
+| **NT 2025.002** | Nota técnica da NF-e que adiciona os campos de IBS/CBS; leiautes obrigatórios desde jan-2026 |
+| **D2C / DTC** | Direct-to-consumer: venda da marca/indústria diretamente ao consumidor final |
+| **RTM** | Route to market: desenho de canais entre a fábrica e o consumidor |
 
-## B. Sources and further reading
+## B. Fontes e leitura adicional
 
-Primary: EC 132/2023; LC 214/2025 and LC 227/2026 (Planalto); Receita Federal "Reforma Tributária — Orientações 2026"; Ministério da Fazenda regulation portal and rate studies; CGIBS/Receita joint guidance on split payment phases. Market data: ABComm, Conversion monthly e-commerce reports, NeoFeed and press compilations of BTG Pactual GMV-share estimates, company disclosures (MELI, Sea, Amazon, Magalu, Casas Bahia, LWSA, TOTVS, VTEX). Practitioner literature on platform liability and the hybrid regime: Conjur, GSGA, Systax, Thomson Reuters, Tax Group, IOB analyses (2025-26). All exhibits marked "our estimates" follow the stated assumptions in their footnotes.
+Primárias: EC 132/2023; LC 214/2025 e LC 227/2026 (Planalto); Receita Federal, "Reforma Tributária — Orientações 2026"; portal de regulamentação e estudos de alíquota do Ministério da Fazenda; orientações conjuntas Receita/CGIBS sobre as fases do split payment. Dados de mercado: ABComm, relatórios mensais de e-commerce da Conversion, compilações da NeoFeed e da imprensa sobre estimativas de share do BTG Pactual, divulgações de companhias (MELI, Sea, Amazon, Magalu, Casas Bahia, LWSA, TOTVS, VTEX). Literatura de praticantes sobre responsabilidade das plataformas e regime híbrido: análises de Conjur, GSGA, Systax, Thomson Reuters, Tax Group e IOB (2025-26). Todos os quadros marcados "nossas estimativas" seguem as premissas declaradas em suas notas de rodapé.
 
 ## C. Disclaimer
 
-This document is an independent thematic research piece prepared for analytical discussion. It is not produced, reviewed or endorsed by any bank or broker-dealer; it contains no securities ratings, price targets or investment recommendations. Forward-looking statements and exhibits labeled "our estimates" are illustrative scenarios built on stated assumptions from public information as of June 10, 2026, and may prove materially wrong. Nothing herein constitutes investment, legal, accounting or tax advice; readers should consult qualified advisors before acting on any topic discussed. Tax legislation referenced (EC 132/2023, LC 214/2025, LC 227/2026 and implementing acts) remains subject to further regulation and amendment.
+Este documento é um trabalho de research temático independente, preparado para discussão analítica. Não foi produzido, revisado ou endossado por qualquer banco ou corretora; não contém ratings de valores mobiliários, preços-alvo ou recomendações de investimento. Afirmações prospectivas e quadros rotulados "nossas estimativas" são cenários ilustrativos construídos sobre premissas declaradas a partir de informações públicas em 10 de junho de 2026, e podem se revelar materialmente errados. Nada aqui constitui aconselhamento de investimento, jurídico, contábil ou tributário; o leitor deve consultar assessores qualificados antes de agir sobre qualquer tema discutido. A legislação tributária referida (EC 132/2023, LC 214/2025, LC 227/2026 e atos de implementação) permanece sujeita a regulamentação adicional e emendas.

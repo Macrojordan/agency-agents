@@ -9,6 +9,7 @@ SECTIONS = [
     "01_cover_exec.md",
     "02_reform_marketplaces.md",
     "03_sellers_platforms_software.md",
+    "035_industria.md",
     "04_hypotheses_framework_risks.md",
 ]
 
@@ -20,10 +21,10 @@ CSS = """
 @page {
   size: A4;
   margin: 18mm 15mm 17mm 15mm;
-  @top-left { content: "Tax Reform Primer: The Great Replatforming of Brazilian E-commerce"; font-size: 7pt; color: #9E1B32; font-family: Helvetica, Arial, sans-serif; }
-  @top-right { content: "June 2026"; font-size: 7pt; color: #888; font-family: Helvetica, Arial, sans-serif; }
+  @top-left { content: "Primer da Reforma Tributária: O Grande Replatforming do E-commerce Brasileiro"; font-size: 7pt; color: #9E1B32; font-family: Helvetica, Arial, sans-serif; }
+  @top-right { content: "Junho 2026"; font-size: 7pt; color: #888; font-family: Helvetica, Arial, sans-serif; }
   @bottom-right { content: counter(page); font-size: 8pt; color: #888; font-family: Helvetica, Arial, sans-serif; }
-  @bottom-left { content: "Independent thematic research — illustrative estimates; not investment advice"; font-size: 6.5pt; color: #AAAAAA; font-family: Helvetica, Arial, sans-serif; }
+  @bottom-left { content: "Research temático independente — estimativas ilustrativas; não constitui recomendação de investimento"; font-size: 6.5pt; color: #AAAAAA; font-family: Helvetica, Arial, sans-serif; }
 }
 body { font-family: Helvetica, Arial, sans-serif; font-size: 9.2pt; line-height: 1.42; color: #1A1A1A; }
 .masthead { border-bottom: 3px solid #9E1B32; padding-bottom: 4px; margin-bottom: 10px; }
@@ -53,5 +54,5 @@ blockquote { border-left: 3px solid #C99700; background: #FBF7EC; margin: 8px 0;
 html = f"<html><head><meta charset='utf-8'><style>{CSS}</style></head><body>{body}</body></html>"
 out_html = os.path.join(BASE, "report.html")
 open(out_html, "w", encoding="utf-8").write(html)
-HTML(out_html, base_url=BASE).write_pdf(os.path.join(BASE, "Brazil_Tax_Reform_Ecommerce_Primer.pdf"))
+HTML(out_html, base_url=BASE).write_pdf(os.path.join(BASE, "Primer_Reforma_Tributaria_Ecommerce_BR.pdf"))
 print("PDF written")

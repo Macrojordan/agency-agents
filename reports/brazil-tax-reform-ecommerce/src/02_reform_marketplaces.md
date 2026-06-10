@@ -1,128 +1,128 @@
 <div class="pagebreak"></div>
 
-# Part I — Tax Reform 101: From Five Taxes to a Dual VAT, in the Time It Takes to Raise a Child
+# Parte I — Reforma Tributária 101: de Cinco Tributos a um IVA Dual, no Tempo de Criar um Filho
 
-*Readers fluent in EC 132/LC 214 can skip to Part II. For everyone else, this section is the minimum viable understanding required to model anything in Brazilian consumer/internet for the next eight years.*
+*Leitores fluentes em EC 132/LC 214 podem pular para a Parte II. Para os demais, esta seção é o entendimento mínimo viável para modelar qualquer coisa em consumo/internet no Brasil pelos próximos oito anos.*
 
-## 1.1 What exactly is being replaced — and why it was killing online commerce in particular
+## 1.1 O que exatamente está sendo substituído — e por que isso sufocava justamente o comércio on-line
 
-Brazil's current consumption tax stack is a five-layer accident of history: **ICMS** (a state VAT-like tax with 27 different legislations, internal rates of 17-22%, interstate rates of 4/7/12%, and an industry of special regimes), **ISS** (a municipal services tax of 2-5% across 5,570 municipalities), **PIS and Cofins** (federal contributions with two coexisting regimes — cumulative at 3.65% and non-cumulative at 9.25% — and case law thick enough to have produced the largest tax dispute in world history, the "thesis of the century" on ICMS in the PIS/Cofins base), and **IPI** (a federal manufacturing excise). Together they raise roughly **R$1.5 trillion a year — about 13% of GDP** — through mechanisms that tax exports, tax investment, cascade through supply chains, and change at state lines.
+A pilha tributária de consumo vigente no Brasil é um acidente histórico em cinco camadas: **ICMS** (um quase-IVA estadual com 27 legislações diferentes, alíquotas internas de 17-22%, interestaduais de 4/7/12% e uma indústria de regimes especiais), **ISS** (tributo municipal sobre serviços de 2-5% em 5.570 municípios), **PIS e Cofins** (contribuições federais com dois regimes coexistentes — cumulativo a 3,65% e não cumulativo a 9,25% — e jurisprudência espessa o bastante para ter produzido a maior disputa tributária da história mundial, a "tese do século" do ICMS na base de PIS/Cofins) e **IPI** (excise federal sobre a manufatura). Juntos, arrecadam cerca de **R$1,5 trilhão por ano — aproximadamente 13% do PIB** — por mecanismos que tributam exportação, tributam investimento, cascateiam pelas cadeias e mudam na divisa de cada estado.
 
-![Figure 7 — Consumption tax revenue being replaced](figures/fig04_taxes_replaced.png)
+![Figura 7 — Receita de tributos sobre consumo substituída](figures/fig04_taxes_replaced.png)
 
-*Source: National accounts and Receita Federal data, 2024, our compilation*
+*Fonte: contas nacionais e dados da Receita Federal, 2024, nossa compilação*
 
-Three pathologies of the old system matter disproportionately for e-commerce:
+Três patologias do sistema antigo pesam desproporcionalmente sobre o e-commerce:
 
-- **ICMS Substituição Tributária (ST).** For dozens of categories (beauty, electronics, auto parts, beverages), the state collects ICMS *upfront* from the manufacturer/importer on a guessed retail price (the MVA margin). Online sellers — whose realized prices are often below the guessed margin — systematically overpay and then fight for refunds. ST is also the reason category tax treatment, not logistics, has dictated many sellers' product mix.
-- **DIFAL and the interstate maze.** Since e-commerce ships across state lines by default, every B2C interstate sale triggers a rate differential calculation (DIFAL) owed to the destination state, with its own registrations, guias and deadlines — multiplied by up to 27 states. This is the single largest compliance complaint of mid-sized online sellers.
-- **The fiscal war.** States bid for distribution centers with ICMS credits and deferrals (Espírito Santo's FUNDAP and import benefits, Santa Catarina's TTDs, Minas Gerais' e-commerce regimes). The result: warehouse geography that optimizes tax, not delivery time — and a cost advantage available only to players big enough to negotiate it.
+- **ICMS Substituição Tributária (ST).** Em dezenas de categorias (beleza, eletrônicos, autopeças, bebidas), o estado cobra o ICMS *antecipadamente* do fabricante/importador sobre um preço de varejo presumido (a margem MVA). Sellers on-line — cujos preços realizados costumam ficar abaixo da margem presumida — sistematicamente pagam a mais e depois brigam por ressarcimento. A ST também é a razão pela qual, em muitos casos, o tratamento fiscal da categoria, e não a logística, ditou o sortimento dos sellers.
+- **DIFAL e o labirinto interestadual.** Como o e-commerce cruza divisas estaduais por padrão, toda venda B2C interestadual dispara o cálculo do diferencial de alíquota (DIFAL) devido ao estado de destino, com inscrições, guias e prazos próprios — multiplicados por até 27 estados. É a maior queixa de compliance dos sellers de médio porte.
+- **A guerra fiscal.** Estados disputam centros de distribuição com créditos presumidos e diferimentos de ICMS (FUNDAP e benefícios de importação no Espírito Santo, TTDs de Santa Catarina, regimes de e-commerce de Minas Gerais). Resultado: uma geografia de armazéns que otimiza imposto, não prazo de entrega — e uma vantagem de custo acessível apenas a quem tem porte para negociá-la.
 
-The system's aggregate drag is well documented: ~1,501 hours/year of compliance for a mid-size firm (Figure 1), an estimated **R$5+ trillion stock of tax litigation (~75% of GDP)**, and an efficiency loss that mainstream estimates (Ministério da Fazenda, academic studies) put at **+4% to +12% of long-run GDP** once the reform matures. Whatever the true number, the direction is uncontroversial — which is precisely why the reform passed after 30 years of failed attempts.
+O peso agregado do sistema é bem documentado: ~1.501 horas/ano de compliance para uma empresa média (Figura 1), um estoque estimado de **mais de R$5 trilhões em litígios tributários (~75% do PIB)** e uma perda de eficiência que as estimativas correntes (Ministério da Fazenda, estudos acadêmicos) colocam entre **+4% e +12% do PIB de longo prazo** quando a reforma amadurecer. Seja qual for o número verdadeiro, a direção é incontroversa — e é exatamente por isso que a reforma passou depois de 30 anos de tentativas fracassadas.
 
-## 1.2 What replaces it: CBS + IBS + IS, and the design features that matter
+## 1.2 O que entra no lugar: CBS + IBS + IS, e as características de desenho que importam
 
-Constitutional Amendment **EC 132/2023** (December 2023) and its first regulation, **Complementary Law 214/2025** (January 2025), create a textbook dual VAT:
+A Emenda Constitucional **EC 132/2023** (dezembro de 2023) e sua primeira regulamentação, a **Lei Complementar 214/2025** (janeiro de 2025), criam um IVA dual de manual:
 
-![Figure 8 — From five overlapping taxes to a dual VAT + excise](figures/fig08_old_vs_new.png)
+![Figura 8 — De cinco tributos sobrepostos a um IVA dual + seletivo](figures/fig08_old_vs_new.png)
 
-*Source: EC 132/2023, LC 214/2025, our illustration*
+*Fonte: EC 132/2023, LC 214/2025, nossa ilustração*
 
-- **CBS** (Contribuição sobre Bens e Serviços): the *federal* leg, replacing PIS, Cofins and (in effect) IPI. Reference rate currently estimated around **9.3%**.
-- **IBS** (Imposto sobre Bens e Serviços): the *state + municipal* leg, replacing ICMS and ISS, administered by a national **Comitê Gestor (CGIBS)** created definitively by **LC 227/2026** (sanctioned January 13, 2026, together with the IBS administrative-litigation rules and revenue-distribution mechanics). Reference rate currently estimated around **18.7%**.
-- **IS** (Imposto Seletivo): a federal excise on goods/services harmful to health or the environment (tobacco, alcohol, sugary drinks, mining, betting…), from 2027.
+- **CBS** (Contribuição sobre Bens e Serviços): a perna *federal*, substituindo PIS, Cofins e (na prática) o IPI. Alíquota de referência estimada hoje em torno de **9,3%**.
+- **IBS** (Imposto sobre Bens e Serviços): a perna *estadual + municipal*, substituindo ICMS e ISS, administrada por um **Comitê Gestor nacional (CGIBS)** criado em definitivo pela **LC 227/2026** (sancionada em 13 de janeiro de 2026, junto com as regras do contencioso administrativo do IBS e da distribuição da arrecadação). Alíquota de referência estimada hoje em torno de **18,7%**.
+- **IS** (Imposto Seletivo): excise federal sobre bens/serviços prejudiciais à saúde ou ao meio ambiente (tabaco, álcool, bebidas açucaradas, mineração, apostas…), a partir de 2027.
 
-Combined reference rate: the Ministry of Finance's 2024 technical estimate was **26.5%** (IBS 17.7% + CBS 8.8%); more recent estimates cluster around **~28%**, reflecting the exemptions added in Congress. Either way, Brazil lands at the **top of the world VAT table** (Figure 3) — with a constitutional "review clause" obliging rate-reduction proposals if the burden exceeds the 2024 baseline when measured in 2031.
+Alíquota de referência combinada: a estimativa técnica do Ministério da Fazenda em 2024 era de **26,5%** (IBS 17,7% + CBS 8,8%); estimativas mais recentes orbitam **~28%**, refletindo as exceções adicionadas no Congresso. De um jeito ou de outro, o Brasil aterrissa no **topo do ranking mundial de IVA** (Figura 3) — com uma "trava de revisão" constitucional que obriga propostas de redução caso a carga supere o patamar de 2024 quando medida em 2031.
 
-The design features — more than the rate — are what rewires commerce:
+As características de desenho — mais do que a alíquota — são o que reconfigura o comércio:
 
-1. **Full, immediate, financial input credits.** Anything a business buys with IBS/CBS on the invoice generates credit (the main exception: personal-use items). Credits are tied to *tax actually paid* — which is what makes split payment (below) the keystone of the system.
-2. **Destination principle.** Revenue accrues to where the *buyer* is, not where the seller or warehouse is. Combined with uniform national rules, this kills the rationale for the fiscal war — and for tax-driven DC placement.
-3. **Tax "por fora", visible on every invoice.** Prices and taxes decouple; e-invoices (NF-e/NFC-e/NFS-e) carry dedicated IBS/CBS fields — mandatory in layouts since **January 2026** (NT 2025.002 and successors).
-4. **Split payment.** At financial settlement, the payment arrangement can segregate the tax slice and remit it directly — see Section 1.4.
-5. **Differentiated regimes.** Zero rate on the national basic food basket; **60% rate reductions** for health, education, medicines, agricultural inputs, etc.; **30% reduction** for regulated professions; specific regimes for fuels, financial services, real estate, hotels; **cashback** of CBS (100%) and IBS (minimum 20%) on utilities for low-income (CadÚnico) households; a **"nanoentrepreneur"** carve-out (individuals below R$40.5k/year are not IBS/CBS taxpayers); and the continuation of Simples Nacional and the Manaus Free Trade Zone with adapted mechanics.
+1. **Crédito de insumo integral, imediato e financeiro.** Tudo que uma empresa compra com IBS/CBS destacado gera crédito (exceção principal: itens de uso pessoal). O crédito é vinculado ao *imposto efetivamente recolhido* — e é isso que faz do split payment (abaixo) a pedra angular do sistema.
+2. **Princípio do destino.** A receita pertence a onde está o *comprador*, não onde estão o vendedor ou o armazém. Combinado a regras nacionais uniformes, mata a razão de ser da guerra fiscal — e do CD alocado por imposto.
+3. **Imposto "por fora", visível em cada nota.** Preço e tributo se separam; os documentos fiscais eletrônicos (NF-e/NFC-e/NFS-e) carregam campos próprios de IBS/CBS — obrigatórios nos leiautes desde **janeiro de 2026** (NT 2025.002 e sucessoras).
+4. **Split payment.** Na liquidação financeira, o arranjo de pagamento pode segregar a fatia do imposto e remetê-la diretamente — ver Seção 1.4.
+5. **Regimes diferenciados.** Alíquota zero na cesta básica nacional; **redução de 60%** para saúde, educação, medicamentos, insumos agropecuários etc.; **redução de 30%** para profissões regulamentadas; regimes específicos para combustíveis, serviços financeiros, imóveis, hotelaria; **cashback** de CBS (100%) e IBS (mínimo de 20%) em contas de luz, água e gás para famílias do CadÚnico; a figura do **"nanoempreendedor"** (pessoas físicas abaixo de R$40,5 mil/ano não são contribuintes de IBS/CBS); e a continuidade do Simples Nacional e da Zona Franca de Manaus com mecânicas adaptadas.
 
-## 1.3 The timeline: an eight-year live migration with three cliff edges
+## 1.3 O cronograma: uma migração ao vivo de oito anos com três penhascos
 
-The transition (Figure 2) is deliberately gradual, but it is not smooth — it has three discrete cliffs that matter for modeling:
+A transição (Figura 2) é deliberadamente gradual, mas não é suave — tem três degraus discretos que importam para a modelagem:
 
-**Figure 9 — Transition cheat-sheet for modeling purposes**
+**Figura 9 — Cola da transição para fins de modelagem**
 
-| Year | What changes | Why it matters for e-commerce |
+| Ano | O que muda | Por que importa para o e-commerce |
 |---|---|---|
-| **2026** (now) | CBS 0.9% + IBS 0.1% "test rates"; amounts reported on every e-invoice (payment waived for firms compliant with reporting obligations); offsettable against PIS/Cofins | Forces every seller, platform and ERP to *run the new math in production* — the de facto certification year for the software layer |
-| **2027** | **Cliff #1.** CBS at full rate; PIS/Cofins extinct; IPI zeroed (except Manaus); IS begins; **split payment goes live (opt-in, Pix/boleto first)**; Simples hybrid elections (made Sep-26) take effect | Federal leg (~9.3%) switches overnight; services and platform fees feel it first; the float starts draining |
-| **2029-2032** | **Cliff #2 (a ramp).** ICMS/ISS shrink 10% per year (to 90/80/70/60% of current), IBS scales up proportionally; fiscal-war benefits melt at the same pace (compensation fund pays certified benefits) | The interstate/ST/incentive unwind — DC re-optimization, ST categories repricing, B2B credit dynamics dominate |
-| **2033** | **Cliff #3.** ICMS and ISS extinct; IBS at full rate; destination principle complete | Steady state: ~28% dual VAT, world's most digitized collection system |
+| **2026** (agora) | "Alíquotas-teste" de CBS 0,9% + IBS 0,1%; valores destacados em toda nota eletrônica (recolhimento dispensado para quem cumpre as obrigações acessórias); compensável com PIS/Cofins | Obriga todo seller, plataforma e ERP a *rodar a nova matemática em produção* — o ano de homologação de facto da camada de software |
+| **2027** | **Penhasco nº 1.** CBS em alíquota cheia; PIS/Cofins extintos; IPI zerado (exceto ZFM); IS estreia; **split payment entra em operação (opt-in, Pix/boleto primeiro)**; opções pelo Simples híbrido (feitas em set-26) entram em vigor | A perna federal (~9,3%) vira da noite para o dia; serviços e tarifas de plataforma sentem primeiro; o float começa a drenar |
+| **2029-2032** | **Penhasco nº 2 (uma rampa).** ICMS/ISS encolhem 10% ao ano (para 90/80/70/60% do atual), IBS sobe proporcionalmente; benefícios da guerra fiscal derretem no mesmo ritmo (fundo de compensação paga benefícios certificados) | O desmonte de interestadual/ST/incentivos — reotimização de CDs, repricing de categorias de ST, dinâmica de crédito B2B dominam |
+| **2033** | **Penhasco nº 3.** ICMS e ISS extintos; IBS em alíquota cheia; princípio do destino completo | Regime permanente: IVA dual de ~28%, o sistema de arrecadação mais digitalizado do mundo |
 
-*Source: EC 132/2023, LC 214/2025, Receita Federal 2026 guidance, our framing*
+*Fonte: EC 132/2023, LC 214/2025, orientações da Receita Federal para 2026, nossa estruturação*
 
-![Figure 10 — Fiscal-war incentives phase out with ICMS itself](figures/fig16_fiscal_war.png)
+![Figura 10 — Os incentivos da guerra fiscal somem junto com o próprio ICMS](figures/fig16_fiscal_war.png)
 
-*Source: EC 132/2023 (transition rules), our illustration*
+*Fonte: EC 132/2023 (regras de transição), nossa ilustração*
 
-A subtlety worth flagging: **2026 is not "nothing happening."** The test-rate year obliges correct IBS/CBS calculation and reporting on every document, with the waiver of payment conditional on compliance. Tax authorities are effectively running a national integration test — and building, transaction by transaction, the most granular map of seller behavior Brazil has ever had. The enforcement asymmetry of 2027+ starts with the data collected in 2026.
+Uma sutileza que vale destacar: **2026 não é "nada acontecendo".** O ano-teste obriga cálculo e destaque corretos de IBS/CBS em cada documento, com a dispensa de recolhimento condicionada ao compliance. O fisco está, na prática, rodando um teste de integração nacional — e construindo, transação a transação, o mapa mais granular de comportamento de sellers que o Brasil já teve. A assimetria de enforcement de 2027 em diante começa com os dados coletados em 2026.
 
-## 1.4 Split payment: the most consequential payments-system change since Pix
+## 1.4 Split payment: a mudança mais consequente no sistema de pagamentos desde o Pix
 
-LC 214/2025 (arts. 31 et seq.) introduces **split payment**: at settlement, the payment service provider segregates the IBS/CBS amount indicated on the transaction's fiscal document and remits it directly to the tax authority, with the seller receiving the net. Receita Federal guidance and the 2026 regulation confirm a **2027 start, opt-in and phased**: initially via Pix, boleto and account transfers; cards and other arrangements in subsequent phases (~2030-31 in our base case); three operating modes ("intelligent" — reconciled against the invoice in real time, "simplified" — a fixed percentage with later true-up, and manual remittance by the buyer in B2B).
+A LC 214/2025 (arts. 31 e seguintes) introduz o **split payment**: na liquidação, o prestador de serviços de pagamento segrega o valor de IBS/CBS indicado no documento fiscal da transação e o remete diretamente ao fisco, com o seller recebendo o líquido. As orientações da Receita Federal e o regulamento de 2026 confirmam **início em 2027, opt-in e faseado**: inicialmente via Pix, boleto e transferências; cartões e demais arranjos em fases seguintes (~2030-31 em nosso cenário-base); três modalidades de operação ("inteligente" — conciliada com a nota em tempo real, "simplificada" — percentual fixo com ajuste posterior, e recolhimento manual pelo comprador no B2B).
 
-Three properties make split payment the reform's center of gravity:
+Três propriedades fazem do split payment o centro de gravidade da reforma:
 
-- **It closes the credit-fraud loop.** Buyers' input credits become conditional on tax *actually collected* — split payment is how sellers guarantee their invoices generate usable credits, which means **B2B buyers will demand split-enabled sellers**. "Opt-in" is legally true and commercially misleading: the credit mechanics make adoption self-enforcing up the supply chain.
-- **It removes the float** (Figure 4). Today a seller collects the full price and remits taxes around day 20-25 of the following month — an average **~38 days of float on ~28% of the ticket**. Split payment takes that to ~zero on covered rails. We quantify the seller-level working capital shock in Part III.
-- **It runs through the marketplace stack.** In marketplace transactions, the regulation contemplates multi-party splits — tax slice, platform commission, sub-acquirer fees and seller net all carved at settlement. The entity operationally positioned to orchestrate that is the platform/PSP, not the seller. This is the technical foundation of the platform-as-tax-infrastructure thesis that runs through this report.
+- **Fecha o ciclo da fraude de crédito.** O crédito do comprador passa a depender do imposto *efetivamente recolhido* — o split payment é como o seller garante que suas notas geram créditos utilizáveis, o que significa que **compradores B2B vão exigir fornecedores habilitados no split**. O "opt-in" é juridicamente verdadeiro e comercialmente enganoso: a mecânica do crédito torna a adoção autoexecutável cadeia acima.
+- **Elimina o float** (Figura 4). Hoje o seller recebe o preço cheio e recolhe os tributos por volta do dia 20-25 do mês seguinte — em média **~38 dias de float sobre ~28% do tíquete**. O split payment leva isso a ~zero nos trilhos cobertos. Quantificamos o choque de capital de giro no nível do seller na Parte III.
+- **Atravessa a pilha do marketplace.** Em transações de marketplace, a regulamentação contempla splits multipartes — fatia do imposto, comissão da plataforma, tarifas de subadquirência e líquido do seller, todos separados na liquidação. A entidade operacionalmente posicionada para orquestrar isso é a plataforma/PSP, não o seller. Essa é a fundação técnica da tese de plataforma-como-infraestrutura-tributária que atravessa este relatório.
 
 <div class="pagebreak"></div>
 
-# Part II — Why Marketplaces Sit at the Epicenter
+# Parte II — Por Que os Marketplaces Estão no Epicentro
 
-## 2.1 The collision course: a R$380bn market built partly on the seams of the old system
+## 2.1 Rota de colisão: um mercado de R$380 bi construído em parte sobre as costuras do sistema antigo
 
-Brazilian e-commerce closed 2025 at roughly **R$380bn in GMV (+15% y/y)**, having compounded ~23% a year since 2019. Marketplaces intermediate an estimated 75-80% of it. Mercado Libre leads with ~47% of GMV among domestic players (~36% including cross-border platforms), followed by Shopee (~14%), Amazon (~10%), Magalu (~9%), Shein (~5%) and a long tail that includes Casas Bahia, Americanas and the May-2025 entrant TikTok Shop.
+O e-commerce brasileiro fechou 2025 em cerca de **R$380 bi de GMV (+15% a/a)**, tendo composto ~23% ao ano desde 2019. Marketplaces intermedeiam cerca de 75-80% disso. O Mercado Livre lidera com ~47% do GMV entre os players domésticos (~36% incluindo as plataformas cross-border), seguido de Shopee (~14%), Amazon (~10%), Magalu (~9%), Shein (~5%) e uma cauda longa que inclui Casas Bahia, Americanas e o TikTok Shop, entrante de maio de 2025.
 
-![Figure 11 — Brazil e-commerce GMV, 2019-2028E](figures/fig05_ecommerce_gmv.png)
+![Figura 11 — GMV do e-commerce Brasil, 2019-2028E](figures/fig05_ecommerce_gmv.png)
 
-*Source: ABComm/Conversion/NeoFeed compilations, our estimates for 2026-28*
+*Fonte: compilações ABComm/Conversion/NeoFeed, nossas estimativas para 2026-28*
 
-![Figure 12 — GMV share by platform, 2025E](figures/fig06_market_share.png)
+![Figura 12 — Participação no GMV por plataforma, 2025E](figures/fig06_market_share.png)
 
-*Source: BTG Pactual and Conversion estimates as reported by press, our triangulation — treat as approximate*
+*Fonte: estimativas de BTG Pactual e Conversion conforme imprensa, nossa triangulação — tratar como aproximado*
 
-It is impossible to understand the reform's impact without acknowledging an uncomfortable fact: **part of the online price advantage Brazilian consumers enjoyed over the last decade was tax-shaped.** Four seams of the old system flowed straight into marketplace economics:
+É impossível entender o impacto da reforma sem reconhecer um fato desconfortável: **parte da vantagem de preço on-line de que o consumidor brasileiro desfrutou na última década tinha formato de imposto.** Quatro costuras do sistema antigo desaguavam direto na economia dos marketplaces:
 
-1. **Regime arbitrage at the long tail.** A large share of marketplace sellers operate under Simples/MEI (we estimate ~80% of active sellers, though only ~35% of 3P GMV; Figure 15 in Part III), paying effective consumption-tax rates far below the regular regime — economically rational, legally intended, but also the foundation for widespread *under-declaration* and *CNPJ-splitting* ("pejotização do estoque") that thrived where enforcement was hard.
-2. **Outright informality.** Unregistered sellers (CPF-based accounts, no invoices) historically accounted for a meaningful slice of long-tail GMV in categories like phone accessories, cosmetics and apparel — estimates vary wildly; platforms have been tightening since 2023-24, but enforcement was *the platform's choice*, not its obligation.
-3. **Cross-border de-minimis.** Until mid-2024, sub-US$50 parcels entered effectively tax-free, powering Shein/Shopee/AliExpress's ~6%→~20% share gain (Figure 13). The August 2024 "taxa das blusinhas" (20% import duty + 17% ICMS) compressed but did not close the gap — and notably, the Asian platforms kept growing through it.
-4. **Tax-optimized logistics.** Import benefits (ES, SC) and ST/deferral regimes (MG and others) subsidized the DC footprints of large players and import-heavy sellers alike.
+1. **Arbitragem de regime na cauda longa.** Uma grande parcela dos sellers opera no Simples/MEI (estimamos ~80% dos sellers ativos, embora só ~35% do GMV 3P; Figura 15 na Parte III), pagando alíquotas efetivas de consumo bem abaixo do regime regular — economicamente racional, legalmente desejado, mas também a fundação para a *subdeclaração* disseminada e para o *fracionamento de CNPJs* que prosperaram onde fiscalizar era difícil.
+2. **Informalidade pura.** Sellers não registrados (contas em CPF, sem nota) historicamente responderam por uma fatia relevante do GMV de cauda longa em categorias como acessórios de celular, cosméticos e vestuário — as estimativas variam muito; as plataformas vêm apertando desde 2023-24, mas o enforcement era *escolha da plataforma*, não obrigação.
+3. **De-minimis do cross-border.** Até meados de 2024, encomendas abaixo de US$50 entravam praticamente sem imposto, alimentando o salto de share de ~6%→~20% de Shein/Shopee/AliExpress. A "taxa das blusinhas" de agosto de 2024 (20% de imposto de importação + 17% de ICMS) comprimiu mas não fechou o gap — e, notavelmente, as plataformas asiáticas seguiram crescendo através dele.
+4. **Logística otimizada por imposto.** Benefícios de importação (ES, SC) e regimes de ST/diferimento (MG e outros) subsidiavam as malhas de CDs tanto dos grandes players quanto dos sellers importadores.
 
-![Figure 13 — Cross-border platforms' share of Brazilian e-commerce](figures/fig22_crossborder.png)
+![Figura 13 — Participação das plataformas cross-border no e-commerce brasileiro](figures/fig22_crossborder.png)
 
-*Source: Conversion, NeoFeed, company disclosures, our estimates*
+*Fonte: Conversion, NeoFeed, divulgações de companhias, nossas estimativas*
 
-The reform systematically closes seams 2, 3 and 4, and re-prices seam 1. That is why we call this the great *replatforming*: the competitive baseline of online retail in Brazil is being reset by law, on a published schedule.
+A reforma fecha sistematicamente as costuras 2, 3 e 4, e reprecifica a costura 1. Por isso chamamos esse processo de grande *replatforming*: a linha de base competitiva do varejo on-line no Brasil está sendo zerada por lei, em cronograma publicado.
 
-## 2.2 The platform becomes legally part of the tax chain (LC 214 arts. 22+, LC 227/2026)
+## 2.2 A plataforma passa a integrar juridicamente a cadeia tributária (LC 214 arts. 22+, LC 227/2026)
 
-The conceptual novelty of LC 214/2025 for our sector is that it defines the **digital platform** as a tax actor. A platform is in scope when it intermediates remote sales **and controls at least one essential element of the operation** — charging/payment, terms and conditions, or delivery. (Pure advertising venues and price comparators are out of scope.) Once in scope, the platform has two heads of liability:
+A novidade conceitual da LC 214/2025 para o nosso setor é definir a **plataforma digital** como ator tributário. Uma plataforma está no escopo quando intermedeia vendas não presenciais **e controla ao menos um elemento essencial da operação** — cobrança/pagamento, termos e condições, ou entrega. (Veículos puramente publicitários e comparadores de preço ficam fora.) Uma vez no escopo, a plataforma tem duas frentes de responsabilidade:
 
-![Figure 14 — Platform liability decision tree](figures/fig10_liability_tree.png)
+![Figura 14 — Árvore de decisão da responsabilidade da plataforma](figures/fig10_liability_tree.png)
 
-*Source: LC 214/2025 arts. 22 et seq., LC 227/2026 adjustments, our illustration*
+*Fonte: LC 214/2025 arts. 22 e seguintes, ajustes da LC 227/2026, nossa ilustração*
 
-- **Substitute for foreign suppliers.** For cross-border sales intermediated by the platform, the platform itself is liable for IBS/CBS — full stop. This formalizes and extends the Remessa Conforme logic: the marketplace is the importer-of-record's tax agent, and "the seller is in Shenzhen" stops being a collection problem for the Brazilian fisc.
-- **Jointly liable for non-compliant domestic sellers.** If a domestic seller fails to issue the fiscal document or is not a registered taxpayer when required, the platform answers for the unpaid IBS/CBS. **LC 227/2026 refined the drafting** to anchor the platform's exposure to the seller's documentary compliance — a relief versus broader readings of the original text, but the commercial consequence stands: *a seller without clean invoices is now a contingent liability on the platform's books.*
+- **Substituta dos fornecedores estrangeiros.** Em vendas cross-border intermediadas pela plataforma, a própria plataforma responde pelo IBS/CBS — ponto final. Isso formaliza e estende a lógica do Remessa Conforme: o marketplace é o agente tributário do importador, e "o seller está em Shenzhen" deixa de ser um problema de cobrança para o fisco brasileiro.
+- **Solidariamente responsável por sellers nacionais não conformes.** Se um seller nacional deixa de emitir o documento fiscal ou não é contribuinte registrado quando deveria, a plataforma responde pelo IBS/CBS não pago. **A LC 227/2026 refinou a redação** para ancorar a exposição da plataforma ao compliance documental do seller — um alívio frente a leituras mais amplas do texto original, mas a consequência comercial permanece: *seller sem nota limpa agora é passivo contingente no balanço da plataforma.*
 
-Add the platform's **reporting obligations** (operation-level data to tax authorities, including for transactions where it is not liable) and its central role in **split payment orchestration**, and the result is a structural reassignment: **the marketplace shifts from neutral intermediary to co-responsible tax infrastructure.** Internationally, this rhymes with the EU's DAC7/VAT e-commerce package and the US marketplace-facilitator laws — but Brazil's version is more muscular, because it couples liability with real-time settlement capture.
+Somem-se as **obrigações de reporte** da plataforma (dados por operação ao fisco, inclusive em transações pelas quais não responde) e seu papel central na **orquestração do split payment**, e o resultado é uma reatribuição estrutural: **o marketplace deixa de ser intermediário neutro e vira infraestrutura tributária corresponsável.** Internacionalmente, isso rima com o pacote DAC7/IVA do e-commerce na UE e com as leis de marketplace facilitator dos EUA — mas a versão brasileira é mais musculosa, porque acopla responsabilidade à captura em tempo real na liquidação.
 
-## 2.3 First-order consequences for how platforms run their marketplaces
+## 2.3 Consequências de primeira ordem para a operação dos marketplaces
 
-We see five direct operational consequences, all of which begin before 2027:
+Vemos cinco consequências operacionais diretas, todas começando antes de 2027:
 
-1. **Onboarding hardens.** CPF-based selling above the nano threshold, missing CNPJs, and invoice-less listings migrate from "growth lever" to "uninsurable risk." Expect documentary KYC at e-commerce scale: regime status, invoice-issuance capability, split-payment enablement as listing prerequisites.
-2. **The platform must read tax regimes.** Commission VAT crediting (Part IV), split mechanics, and liability all vary with the seller's regime (regular / hybrid / Simples / MEI / nano). Seller-regime intelligence becomes a core platform dataset — and a moat for whoever models it best.
-3. **Fiscal services become a product.** Invoice issuance, regime advisory, split reconciliation, credit management: platforms can build/buy these (deepening lock-in and adding ARPU) or push sellers to third-party software (feeding the ecosystem of Part V). The big platforms will do both.
-4. **Category mix gets re-screened.** Categories whose long-tail economics depended on informality or ST quirks (accessories, cosmetics resale, gray-market electronics) face GMV-at-risk reviews; categories gaining from credit mechanics (anything B2B-adjacent: MRO, office, construction materials) get investment.
-5. **Compliance becomes a competitive weapon.** Once liability is symmetric across platforms, the differentiator is who can keep *more* of the long tail alive at *lower* friction — which is a data/software/fintech problem. Scale wins it.
+1. **O onboarding endurece.** Venda em CPF acima do limite nano, CNPJs faltantes e anúncios sem nota migram de "alavanca de crescimento" para "risco não segurável". Esperem KYC documental em escala de e-commerce: situação de regime, capacidade de emissão de nota e habilitação no split payment como pré-requisitos de listagem.
+2. **A plataforma precisa ler regimes tributários.** Crédito do IVA sobre comissões (Parte IV), mecânica do split e responsabilidade variam com o regime do seller (regular / híbrido / Simples / MEI / nano). A inteligência de regime do seller vira dataset central da plataforma — e fosso competitivo de quem modelá-la melhor.
+3. **Serviços fiscais viram produto.** Emissão de nota, assessoria de regime, conciliação do split, gestão de créditos: as plataformas podem construir/comprar isso (aprofundando lock-in e adicionando ARPU) ou empurrar sellers para softwares de terceiros (alimentando o ecossistema da Parte V). As grandes farão as duas coisas.
+4. **O mix de categorias passa por novo screening.** Categorias cuja economia de cauda longa dependia de informalidade ou de esquisitices de ST (acessórios, revenda de cosméticos, eletrônicos de mercado cinza) entram em revisão de GMV em risco; categorias que ganham com a mecânica de crédito (tudo que é B2B-adjacente: MRO, escritório, material de construção) recebem investimento.
+5. **Compliance vira arma competitiva.** Quando a responsabilidade é simétrica entre plataformas, o diferencial é quem mantém *mais* cauda longa viva com *menos* fricção — um problema de dados/software/fintech. Escala vence.
 
-The next two parts work through the financial mechanics for each side of the platform: first the sellers (Part III), then the platforms themselves (Part IV).
+As duas próximas partes percorrem a mecânica financeira de cada lado da plataforma: primeiro os sellers (Parte III), depois as próprias plataformas (Parte IV).

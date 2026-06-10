@@ -1,162 +1,162 @@
 <div class="pagebreak"></div>
 
-# Part III — Sellers: The Long Tail Meets the Full Rate
+# Parte III — Sellers: a Cauda Longa Encontra a Alíquota Cheia
 
-## 3.1 Who actually sells on Brazilian marketplaces
+## 3.1 Quem de fato vende nos marketplaces brasileiros
 
-Brazil's marketplace seller base is enormous and bottom-heavy. Platform disclosures and trade-association data point to **3-4 million active seller accounts** across the major platforms (with heavy multi-homing). Our triangulation of regime mix — built from Receita Federal Simples statistics, platform seller surveys and category structure — is summarized below: **~80% of active sellers sit in MEI or Simples, but they produce only ~35% of 3P GMV**; the regular regime (Presumido/Real) minority produces the bulk of volume.
+A base de sellers de marketplace no Brasil é enorme e pesada na base. Divulgações de plataformas e dados de associações apontam para **3-4 milhões de contas de seller ativas** nas grandes plataformas (com forte multi-homing). Nossa triangulação do mix de regimes — construída a partir das estatísticas do Simples da Receita Federal, pesquisas com sellers e estrutura de categorias — está resumida abaixo: **~80% dos sellers ativos estão no MEI ou no Simples, mas produzem apenas ~35% do GMV 3P**; a minoria do regime regular (Presumido/Real) produz o grosso do volume.
 
-![Figure 15 — Marketplace seller base by tax regime](figures/fig07_seller_mix.png)
+![Figura 15 — Base de sellers de marketplace por regime tributário](figures/fig07_seller_mix.png)
 
-*Source: Receita Federal Simples statistics, platform disclosures, our estimates*
+*Fonte: estatísticas do Simples (Receita Federal), divulgações de plataformas, nossas estimativas*
 
-This shape is the single most important fact for impact analysis, because the reform treats the two halves of the barbell in opposite ways: **regular-regime sellers get a simpler, mostly neutral-to-positive system; Simples/MEI sellers keep their preferential rates but lose relative position** — on credits, on platform fees, and on enforcement asymmetry.
+Esse formato é o fato mais importante para a análise de impacto, porque a reforma trata as duas metades do haltere de maneiras opostas: **sellers do regime regular ganham um sistema mais simples e neutro-a-positivo; sellers do Simples/MEI mantêm suas alíquotas preferenciais mas perdem posição relativa** — em créditos, em tarifas de plataforma e na assimetria de enforcement.
 
-## 3.2 The theoretical impacts, made concrete
+## 3.2 Os impactos teóricos, tornados concretos
 
-**(a) The end of cumulativity helps resellers in the regular regime.** Today a Presumido reseller pays 3.65% PIS/Cofins on *revenue* with no input credit, plus ICMS with ST distortions. Post-reform, the same seller debits ~28% and credits ~28% on COGS, freight, commissions, ads and software — taxing only its *margin* in economic terms. For thin-margin categories (electronics: 4-6% EBT), the swing from revenue-based to margin-based taxation is material and positive.
+**(a) O fim da cumulatividade ajuda revendedores do regime regular.** Hoje um revendedor no Presumido paga 3,65% de PIS/Cofins sobre a *receita*, sem crédito de insumo, mais ICMS com as distorções da ST. Pós-reforma, o mesmo seller debita ~28% e credita ~28% sobre CMV, frete, comissões, ads e software — tributando, em termos econômicos, apenas sua *margem*. Para categorias de margem fina (eletrônicos: 4-6% antes de IR), a troca de tributação sobre receita por tributação sobre margem é material e positiva.
 
-**(b) The end of ICMS-ST removes a silent margin tax.** Sellers in ex-ST categories (beauty, electronics accessories, beverages) stop pre-paying tax on fictitious margins (MVA) they never realize online. Our channel checks suggest effective ST overcollection of 1-3% of revenue for discount-heavy online sellers. Its phase-out (with ICMS, 2029-2033) is a direct margin tailwind for compliant resellers — and removes a key historical *advantage of informality* (informals never paid ST in the first place).
+**(b) O fim do ICMS-ST remove um imposto silencioso de margem.** Sellers de categorias ex-ST (beleza, acessórios de eletrônicos, bebidas) param de antecipar imposto sobre margens fictícias (MVA) que nunca realizam on-line. Nossos checks de canal sugerem sobrecobrança efetiva de ST de 1-3% da receita para sellers on-line agressivos em desconto. Seu phase-out (com o ICMS, 2029-2033) é vento de cauda direto de margem para revendedores conformes — e remove uma *vantagem histórica da informalidade* (informais nunca pagaram ST).
 
-**(c) The B2B credit gap re-prices Simples.** Inside the DAS, a Simples seller passes to a business buyer only the credit equivalent to the tax actually embedded in the DAS (single-digit per R$100). A regular or **hybrid-Simples** seller passes the full ~R$28 (Figure 5). Wherever the buyer is a business — B2B marketplaces, corporate procurement, but also *resellers buying inventory* — Simples-DAS sellers become up to ~20p.p. more expensive in after-credit terms. LC 214 created the **hybrid regime** precisely for this: IBS/CBS apurated outside the DAS at full rate with full credits, other taxes still simplified. **Elections are made each September, effective January (first window: September 2026).**
+**(c) O gap de crédito B2B reprecifica o Simples.** Dentro do DAS, um seller do Simples repassa ao comprador PJ apenas o crédito equivalente ao tributo efetivamente embutido no DAS (um dígito por R$100). Um seller do regime regular ou do **Simples híbrido** repassa os ~R$28 cheios (Figura 5). Onde quer que o comprador seja empresa — marketplaces B2B, compras corporativas, mas também *revendedores comprando estoque* — sellers do Simples-DAS ficam até ~20 p.p. mais caros em termos pós-crédito. A LC 214 criou o **regime híbrido** exatamente para isso: IBS/CBS apurados fora do DAS em alíquota cheia com crédito integral, demais tributos ainda simplificados. **As opções são feitas a cada setembro, com efeito em janeiro (primeira janela: setembro de 2026).**
 
-**Figure 16 — The September 2026 decision: stylized rules of thumb for a Simples seller**
+**Figura 16 — A decisão de setembro de 2026: regras de bolso estilizadas para um seller do Simples**
 
-| Seller profile | Stay in DAS | Go hybrid | Leave Simples |
+| Perfil do seller | Ficar no DAS | Ir ao híbrido | Sair do Simples |
 |---|---|---|---|
-| B2C long tail, low ticket, thin inputs (handmade, used goods) | ✔ best choice | ✗ adds cost & complexity | ✗ |
-| B2C reseller with heavy purchased inputs and marketplace fees | ◐ run the math: lost credits (inputs + fees @28%) vs. DAS simplicity | ◐ often wins above ~R$1mn revenue | ✗ |
-| Any meaningful B2B mix (resellers, corporate buyers) | ✗ uncompetitive after credits | ✔ default answer | ◐ at scale |
-| Near the R$4.8mn Simples ceiling, growing | ◐ | ◐ transition step | ✔ plan the exit |
+| Cauda longa B2C, tíquete baixo, poucos insumos (artesanal, usados) | ✔ melhor escolha | ✗ adiciona custo e complexidade | ✗ |
+| Revendedor B2C com insumos comprados e tarifas de marketplace pesadas | ◐ fazer a conta: créditos perdidos (insumos + tarifas @28%) vs. simplicidade do DAS | ◐ costuma vencer acima de ~R$1 mi de receita | ✗ |
+| Qualquer mix B2B relevante (revendedores, compradores corporativos) | ✗ não competitivo pós-créditos | ✔ resposta padrão | ◐ em escala |
+| Perto do teto de R$4,8 mi do Simples, crescendo | ◐ | ◐ etapa de transição | ✔ planejar a saída |
 
-*Source: LC 214/2025, our framework. ◐ = depends on input/fee intensity and buyer mix.*
+*Fonte: LC 214/2025, nosso framework. ◐ = depende da intensidade de insumos/tarifas e do mix de compradores.*
 
-**(d) Formalization stops being optional.** With platforms jointly liable (Part II), invoice-less selling is being engineered out of the channel; with 2026's universal IBS/CBS reporting, the fisc sees the long tail at transaction level; with split payment, collection precedes evasion. We expect the **2027-2029 window to function as a forced-formalization event** for the informal and under-declaring cohorts — the closest analogue being the 2023-25 cross-border taxation cycle, which compressed but did not kill the Asian platforms' growth (Figure 13). Long-tail GMV does not vanish; it **migrates** — to compliant sellers, to 1P, and partly into price.
+**(d) Formalizar deixa de ser opcional.** Com plataformas solidariamente responsáveis (Parte II), a venda sem nota está sendo eliminada do canal por engenharia; com o reporte universal de IBS/CBS de 2026, o fisco enxerga a cauda longa em nível de transação; com o split payment, a arrecadação precede a evasão. Esperamos que a **janela 2027-2029 funcione como um evento de formalização forçada** para as coortes informais e subdeclarantes — o análogo mais próximo é o ciclo de tributação do cross-border de 2023-25, que comprimiu mas não matou o crescimento das plataformas asiáticas (Figura 13). O GMV de cauda longa não desaparece; ele **migra** — para sellers conformes, para o 1P e, em parte, para o preço.
 
-## 3.3 The financial impacts: margin walks by archetype
+## 3.3 Os impactos financeiros: caminhadas de margem por arquétipo
 
-We model five seller archetypes through the full transition (assumptions in the figure footnote; all "steady state 2033", holding volumes constant — price/volume effects are treated separately in Part VI):
+Modelamos cinco arquétipos de seller ao longo da transição completa (premissas na nota da figura; tudo em "regime permanente 2033", volumes constantes — efeitos de preço/volume são tratados separadamente na Parte VII):
 
-![Figure 17 — Illustrative seller margin walks by archetype](figures/fig12_seller_archetypes.png)
+![Figura 17 — Caminhadas de margem ilustrativas por arquétipo de seller](figures/fig12_seller_archetypes.png)
 
-*Source: our estimates. Key assumptions: combined rate 28%; commissions 16% (electronics 14%, fashion 18%); ads 3% of GMV; ST overcollection today 1.0-2.5% of revenue where applicable; Presumido baseline PIS/Cofins 3.65% cumulative + ICMS effective 12-18%; Simples effective DAS rates per Anexo I/III brackets; hybrid adoption where B2B mix > 30%.*
+*Fonte: nossas estimativas. Premissas-chave: alíquota combinada de 28%; comissões de 16% (eletrônicos 14%, moda 18%); ads de 3% do GMV; sobrecobrança de ST hoje de 1,0-2,5% da receita onde aplicável; baseline do Presumido com PIS/Cofins 3,65% cumulativo + ICMS efetivo de 12-18%; alíquotas efetivas do DAS pelos Anexos I/III; adoção do híbrido quando mix B2B > 30%.*
 
-The pattern that emerges:
+O padrão que emerge:
 
-- **Regular-regime resellers gain** (electronics archetype: +1.1p.p. EBT): full crediting of fees/freight/ads plus ST removal outweighs the higher headline rate.
-- **Simples B2C sellers are roughly flat to slightly negative** (-0.4p.p.): their own DAS doesn't change, but the take-rate wedge (Section 4.2) and compliance spend bite, partially offset for ex-ST categories.
-- **Service-like and digital sellers lose visibly** (-5.5p.p. for the Presumido digital-services archetype): services jump from ISS 2-5% + PIS/Cofins 3.65% (≈ 8-9% combined, cumulative) toward 28% with limited input credits to harvest. This is the reform's known redistributive edge: goods get cheaper relative to services.
+- **Revendedores do regime regular ganham** (arquétipo eletrônicos: +1,1 p.p. de margem): o crédito integral sobre tarifas/frete/ads somado ao fim da ST supera a alíquota nominal mais alta.
+- **Sellers B2C do Simples ficam aproximadamente estáveis a levemente negativos** (-0,4 p.p.): o próprio DAS não muda, mas a cunha do take rate (Seção 4.2) e o gasto de compliance mordem, parcialmente compensados nas categorias ex-ST.
+- **Sellers de perfil de serviços e digitais perdem visivelmente** (-5,5 p.p. para o arquétipo de serviços digitais no Presumido): serviços saltam de ISS 2-5% + PIS/Cofins 3,65% (≈ 8-9% combinados, cumulativos) para perto de 28% com poucos créditos a colher. É a aresta redistributiva conhecida da reforma: bens ficam mais baratos em relação a serviços.
 
-## 3.4 The working capital shock (and who finances it)
+## 3.4 O choque de capital de giro (e quem o financia)
 
-Split payment converts ~38 days of tax float into zero on covered rails. For a seller with the sector-typical mix, that is roughly **2.9% of annualized sales in incremental working capital need** (Figure 18) — concentrated in 2027-2028 for Pix/boleto-weighted sellers and ~2030-31 for card-weighted ones. Sector-wide, applying it to ~R$250bn of 3P GMV yields **~R$7-9bn of float leaving the seller ecosystem**.
+O split payment converte ~38 dias de float tributário em zero nos trilhos cobertos. Para um seller com o mix típico do setor, isso significa cerca de **2,9% das vendas anualizadas em necessidade incremental de capital de giro** (Figura 18) — concentrada em 2027-2028 para sellers com peso de Pix/boleto e ~2030-31 para os de cartão. No agregado, aplicando a ~R$250 bi de GMV 3P, chega-se a **~R$7-9 bi de float saindo do ecossistema de sellers**.
 
-![Figure 18 — Split payment working capital math](figures/fig13_working_capital.png)
+![Figura 18 — A matemática de capital de giro do split payment](figures/fig13_working_capital.png)
 
-*Source: our estimates (38-day average float: ICMS due ~day 20-25 of M+1, PIS/Cofins day 25, weighted by settlement cycles)*
+*Fonte: nossas estimativas (float médio de 38 dias: ICMS devido ~dia 20-25 de M+1, PIS/Cofins dia 25, ponderado pelos ciclos de liquidação)*
 
-Who fills the hole? In order of likelihood: **(i) platform credit arms** — Mercado Crédito, SeaMoney, Magalu fintech — for whom this is underwriting-friendly demand (the borrower's cash flows are visible on-platform); **(ii) acquirer/PSP receivables products**; **(iii) banks, last**. We regard the float transfer as one of the cleanest *platform monetization upgrades* hidden in the reform — credit demand created by law, collateralized by data the platform already owns.
+Quem preenche o buraco? Em ordem de probabilidade: **(i) os braços de crédito das plataformas** — Mercado Crédito, SeaMoney, fintech do Magalu — para quem essa é demanda amigável ao underwriting (o fluxo de caixa do tomador é visível dentro da plataforma); **(ii) produtos de recebíveis de adquirentes/PSPs**; **(iii) bancos, por último**. Vemos a transferência do float como um dos *upgrades de monetização de plataforma* mais limpos escondidos na reforma — demanda de crédito criada por lei, colateralizada por dados que a plataforma já possui.
 
-## 3.5 Compliance cost: worse before (much) better
+## 3.5 Custo de compliance: piora antes de melhorar (muito)
 
-The steady-state system is genuinely simpler — one national rule book, no DIFAL, no ST, pre-filled returns are the stated goal. But sellers must run **two systems in parallel from 2026 to 2032**. Our estimate of the compliance cost curve is a hump: peak burden in 2026-29 at 1.5-2x today's level for Simples-band sellers (new invoice layouts, regime decision, split reconciliation, ERP migration), normalizing well below today's cost after 2033.
+O regime permanente é genuinamente mais simples — um livro de regras nacional, sem DIFAL, sem ST, com declarações pré-preenchidas como objetivo declarado. Mas os sellers precisam rodar **dois sistemas em paralelo de 2026 a 2032**. Nossa estimativa da curva de custo de compliance é uma corcova: pico em 2026-29 a 1,5-2x o nível atual para sellers da faixa do Simples (novos leiautes de nota, decisão de regime, conciliação do split, migração de ERP), normalizando bem abaixo do custo atual depois de 2033.
 
-![Figure 19 — Compliance cost curve through the transition](figures/fig21_compliance_cost.png)
+![Figura 19 — Curva de custo de compliance na transição](figures/fig21_compliance_cost.png)
 
-*Source: our estimates, anchored on accounting-industry fee surveys and SPED-era precedents*
+*Fonte: nossas estimativas, ancoradas em pesquisas de honorários contábeis e nos precedentes da era SPED*
 
-The hump has a corollary we develop in Part V: **someone gets paid to flatten it** — and that someone is the fiscal software layer.
+A corcova tem um corolário que desenvolvemos na Parte V: **alguém é pago para achatá-la** — e esse alguém é a camada de software fiscal.
 
-## 3.6 Seller bottom line
+## 3.6 Linha de chegada para o seller
 
-For a compliant, regular-regime, B2C-goods seller, the reform is **net positive**: simpler, margin-taxing rather than revenue-taxing, ST-free, with cheaper interstate logistics. For the **Simples long tail**, it is a squeeze of relative position rather than a direct tax hike. For the **informal cohort**, it is existential. And for *every* seller, September 2026 (regime election) and the 2027 split-payment start are dated, mandatory P&L events that most have not yet modeled. The dispersion of outcomes across sellers is the widest we have seen from any single regulatory event in Brazilian retail.
-
-<div class="pagebreak"></div>
-
-# Part IV — Platforms: Co-Liability, the Take-Rate Wedge, and the Compliance Moat
-
-## 4.1 The platform P&L meets the reform in six places
-
-1. **Revenue line — commissions/ads taxed at full VAT.** Platform fees today carry ISS (2-5%) + PIS/Cofins; post-2027 they carry CBS, then CBS+IBS toward ~28% "por fora". For sellers who credit it, neutral; for Simples/MEI sellers, a real cost increase (Section 4.2).
-2. **Cost line — compliance buildout.** Liability screening, regime intelligence, split orchestration, reporting pipes. We estimate 15-40bps of GMV in incremental opex during 2026-29 for large platforms, declining thereafter; subscale platforms pay proportionally more (fixed-cost-heavy).
-3. **Risk line — co-liability provisions.** Joint liability for non-compliant sellers becomes a quantifiable contingency, manageable via onboarding policy. The real cost is *forgone GMV* from purged sellers, not assessments paid.
-4. **1P/3P calculus.** 1P benefits fully from input crediting and ST removal — narrowing 3P's old tax-arbitrage advantage. We expect selective re-expansion of 1P in categories where the long tail was informality-subsidized.
-5. **Logistics network.** Destination principle + incentive phase-out re-anchor DC placement on freight/SLA economics. Players with dense, demand-shaped networks (MELI, Amazon, Magalu) gain relative to tax-arbitraged footprints; fulfillment pricing can finally be uniform nationally.
-6. **Fintech & services upside.** Float refinancing (Section 3.4), fiscal SaaS for sellers, split orchestration fees, and ads sold against a formalizing seller base that needs demand more than ever.
-
-## 4.2 The take-rate wedge, quantified
-
-Hold the headline commission at 16%. Today, the platform's fee carries embedded ISS+PIS/Cofins (~12% of the fee); post-reform, the fee is ~14.1% ex-tax + 28% VAT ≈ 18.1% gross. A **regular/hybrid seller credits the 4.0p.p. back — cost unchanged ≈14.1% in after-credit terms. A Simples-DAS or MEI seller cannot — effective cost ≈18.1%.**
-
-![Figure 20 — The take-rate wedge](figures/fig14_take_rate_wedge.png)
-
-*Source: our estimates; assumes platforms hold ex-tax pricing constant and pass VAT "por fora"*
-
-The wedge (~4p.p. of GMV on fee-related spend) forces a strategic choice on platforms:
-
-- **Pass it through** → long-tail sellers' unit economics deteriorate; some churn; prices rise at the long tail; platform optically "raised fees" without raising fees.
-- **Absorb it for Simples sellers** (differential rebates) → protects the seller base at direct take-rate cost; favored by platforms fighting for long-tail liquidity (Shopee, TikTok Shop).
-- **Convert it** — bundle fiscal services/credit so the seller's *all-in* cost of compliance falls even as fees rise → the sophisticated answer, available to platforms with fintech and software assets.
-
-We expect MELI/Amazon to "convert", Shopee/TikTok Shop to partially "absorb", and the squeezed middle (Casas Bahia, Americanas marketplaces) to be forced into "pass-through" — with seller-mix consequences that compound their existing scale disadvantages.
-
-## 4.3 Net effect: an illustrative monetization bridge
-
-Putting the pieces together for a generic large platform: VAT on commissions ≈ neutral (creditable for the GMV-weighted majority); compliance opex -25bps; fiscal services/fintech +75bps; long-tail churn -45bps; formalization share gains +55bps → **net positive ~+60bps of GMV by 2030E**, with high dispersion around scale.
-
-![Figure 21 — Illustrative platform monetization bridge](figures/fig23_platform_bridge.png)
-
-*Source: our estimates*
-
-## 4.4 Player by player
-
-**Mercado Libre — the reform as a moat (well-positioned).** Highest compliance scale in the region, Mercado Pago to orchestrate split natively, Mercado Crédito to refinance the float, and the largest dataset of seller fiscal behavior in LatAm. MELI has lived through marketplace-facilitator regimes in other jurisdictions; Brazil converging to that model plays to muscle memory. Main watch item: long-tail churn in accessories/cosmetics where its informal fringe is largest, and commission VAT pass-through optics.
-
-**Amazon Brazil — structurally aligned (well-positioned).** 1P-heavy mix benefits from full crediting and ST removal; FBA gains from uniform national fulfillment pricing; global experience with marketplace-facilitator/DAC7 compliance transfers directly. Less local fintech to capture the float — the gap vs. MELI.
-
-**Magalu — leveraged to formalization (well-positioned, with execution risk).** A 1P-rooted, invoice-native retailer whose marketplace was built compliance-first ("SuperApp with a CNPJ"). The reform shrinks the price gap vs. informal competition — Magalu's oldest complaint — and its fintech/ads stack can monetize seller services. Balance-sheet constraints limit how aggressively it can fund the float.
-
-**Shopee — the biggest strategic adjustment (challenged, adaptable).** Brazil's #2 by share with the most long-tail-dependent domestic seller base and a residual cross-border line for which it is now tax substitute. The wedge hits its core seller exactly; absorbing it costs take rate just as the unit finally reached profitability. Mitigants: SeaMoney for float credit, demonstrated regulatory adaptability (it survived the 2024 import taxation better than feared — Figure 13).
-
-**Shein / AliExpress / Temu — the arbitrage closes (challenged).** Substitute liability + full IBS/CBS on imports + the 2024 duty stack push landed prices toward domestic parity through 2033. Shein's local-manufacturing pivot is the rational response and partially pre-adapts it. These platforms' growth becomes a logistics/assortment story rather than a tax story — a harder game against MELI's network.
-
-**TikTok Shop — wrong timing, structural headwind (challenged).** Launched May 2025 into what is now a compliance-hardening cycle; its natural seller base (micro-sellers, creators, social sellers) is exactly the cohort facing formalization, the wedge, and split-payment working capital strain. The nanoentrepreneur carve-out (R$40.5k/yr) shelters only hobby scale. We previously argued TikTok Shop could take 5-9% of Brazilian e-commerce within three years of launch; **the reform pushes that toward/below the low end** unless TikTok invests in seller fiscal infrastructure it has not needed elsewhere.
-
-**Casas Bahia / Americanas — neutral tax math, scale problem (challenged).** As invoice-native retailers, their 1P benefits like Magalu's. But their 3P marketplaces lack the fintech/software stack to "convert" the wedge, and compliance opex is fixed-cost-heavy. The reform raises the minimum efficient scale of running a marketplace — unhelpful for #5-#7 players.
-
-**B2B marketplaces & procurement platforms — quiet winners.** Full crediting makes organized, invoice-perfect B2B purchasing *more* valuable (credits are money). We expect B2B e-commerce — historically underdeveloped in Brazil partly because of credit/ST complexity — to be a structural growth pocket of the late transition.
+Para um seller conforme, do regime regular, de bens, B2C, a reforma é **positiva no líquido**: mais simples, tributando margem em vez de receita, sem ST, com logística interestadual mais barata. Para a **cauda longa do Simples**, é um aperto de posição relativa, não um aumento direto de imposto. Para a **coorte informal**, é existencial. E para *todos* os sellers, setembro de 2026 (opção de regime) e o início do split payment em 2027 são eventos de P&L obrigatórios, com data, que a maioria ainda não modelou. A dispersão de resultados entre sellers é a mais ampla que já vimos sair de um único evento regulatório no varejo brasileiro.
 
 <div class="pagebreak"></div>
 
-# Part V — The Software Layer: The Reform's Picks-and-Shovels Trade
+# Parte IV — Plataformas: Corresponsabilidade, a Cunha no Take Rate e o Fosso do Compliance
 
-## 5.1 Mandated demand: every CNPJ re-implements its tax logic, twice
+## 4.1 O P&L da plataforma encontra a reforma em seis lugares
 
-The reform is, operationally, a **forced software migration for the entire formal economy**: new e-invoice layouts with IBS/CBS fields (mandatory since January 2026), new calculation engines (rates, reductions, credits), parallel-run of old and new systems through 2032, split-payment reconciliation from 2027, and regime-election simulators every September. Unlike most software demand, this one has **statutory deadlines and penalties** — the closest precedents are SPED (2007-12) and NF-e mandates, both of which created lasting, profitable software franchises.
+1. **Linha de receita — comissões/ads tributados no IVA cheio.** As tarifas hoje carregam ISS (2-5%) + PIS/Cofins; depois de 2027 carregam CBS, e em seguida CBS+IBS rumo a ~28% "por fora". Para sellers que creditam, neutro; para Simples/MEI, aumento real de custo (Seção 4.2).
+2. **Linha de custo — construção de compliance.** Triagem de responsabilidade, inteligência de regimes, orquestração do split, dutos de reporte. Estimamos 15-40 bps do GMV de opex incremental em 2026-29 para as grandes plataformas, declinando depois; plataformas subescala pagam proporcionalmente mais (custo fixo pesado).
+3. **Linha de risco — provisões de corresponsabilidade.** A responsabilidade solidária por sellers não conformes vira contingência quantificável, administrável via política de onboarding. O custo real é o *GMV renunciado* dos sellers expurgados, não autuações pagas.
+4. **Cálculo 1P/3P.** O 1P se beneficia integralmente do crédito de insumos e do fim da ST — estreitando a velha vantagem de arbitragem tributária do 3P. Esperamos reexpansão seletiva do 1P em categorias onde a cauda longa era subsidiada pela informalidade.
+5. **Malha logística.** Princípio do destino + phase-out de incentivos reancoram a localização de CDs em economia de frete/SLA. Quem tem malha densa e moldada pela demanda (MELI, Amazon, Magalu) ganha em relação a malhas arbitradas por imposto; o preço do fulfillment pode finalmente ser uniforme nacionalmente.
+6. **Upside de fintech e serviços.** Refinanciamento do float (Seção 3.4), SaaS fiscal para sellers, tarifas de orquestração do split e ads vendidos a uma base de sellers em formalização que precisa de demanda mais do que nunca.
 
-We size the opportunity at **R$4-5bn/year of incremental tax-tech spend by 2030** on a current base of ~R$8bn (Figure 22) — split across ERP upgrades, tax engines, e-invoicing middleware, and the new category: split/credit reconciliation.
+## 4.2 A cunha no take rate, quantificada
 
-![Figure 22 — Tax-tech spend: the reform as a "SPED moment"](figures/fig17_software_tam.png)
+Mantenha a comissão nominal em 16%. Hoje, a tarifa da plataforma carrega ISS+PIS/Cofins embutidos (~12% da tarifa); pós-reforma, a tarifa é ~14,1% sem imposto + 28% de IVA ≈ 18,1% bruta. Um **seller regular/híbrido credita os 4,0 p.p. de volta — custo inalterado, ≈14,1% em termos pós-crédito. Um seller do Simples-DAS ou MEI não credita — custo efetivo ≈18,1%.**
 
-*Source: our estimates, anchored on ERP/fiscal software vendor disclosures and SPED-era growth rates*
+![Figura 20 — A cunha no take rate](figures/fig14_take_rate_wedge.png)
 
-## 5.2 Who captures it
+*Fonte: nossas estimativas; assume que as plataformas mantêm o preço sem imposto constante e repassam o IVA "por fora"*
 
-**Figure 23 — The seller-software stack and reform exposure**
+A cunha (~4 p.p. do GMV sobre o gasto com tarifas) força uma escolha estratégica das plataformas:
 
-| Layer | Key players | Reform effect |
+- **Repassar** → a economia unitária da cauda longa piora; parte dá churn; preços sobem na cauda; a plataforma opticamente "subiu tarifa" sem subir tarifa.
+- **Absorver para sellers do Simples** (rebates diferenciados) → protege a base de sellers ao custo direto de take rate; favorecida por plataformas disputando liquidez de cauda longa (Shopee, TikTok Shop).
+- **Converter** — empacotar serviços fiscais/crédito de modo que o custo *all-in* de compliance do seller caia mesmo com a tarifa subindo → a resposta sofisticada, disponível a quem tem ativos de fintech e software.
+
+Esperamos que MELI/Amazon "convertam", que Shopee/TikTok Shop "absorvam" parcialmente, e que o miolo espremido (marketplaces de Casas Bahia, Americanas) seja empurrado ao "repasse" — com consequências de mix de sellers que agravam suas desvantagens de escala existentes.
+
+## 4.3 Efeito líquido: um bridge ilustrativo de monetização
+
+Juntando as peças para uma grande plataforma genérica: IVA sobre comissões ≈ neutro (creditável para a maioria ponderada por GMV); opex de compliance -25 bps; serviços fiscais/fintech +75 bps; churn de cauda longa -45 bps; ganhos de share com formalização +55 bps → **líquido positivo de ~+60 bps do GMV até 2030E**, com alta dispersão em torno da escala.
+
+![Figura 21 — Bridge ilustrativo de monetização da plataforma](figures/fig23_platform_bridge.png)
+
+*Fonte: nossas estimativas*
+
+## 4.4 Player por player
+
+**Mercado Livre — a reforma como fosso (bem posicionado).** A maior escala de compliance da região, Mercado Pago para orquestrar o split nativamente, Mercado Crédito para refinanciar o float e o maior dataset de comportamento fiscal de sellers da América Latina. O MELI já viveu regimes de marketplace facilitator em outras jurisdições; o Brasil convergir para esse modelo aciona memória muscular. Pontos de atenção: churn de cauda longa em acessórios/cosméticos, onde sua franja informal é maior, e a ótica do repasse do IVA sobre comissões.
+
+**Amazon Brasil — estruturalmente alinhada (bem posicionada).** Mix pesado em 1P se beneficia do crédito integral e do fim da ST; o FBA ganha com preço de fulfillment uniforme nacional; a experiência global com compliance de marketplace facilitator/DAC7 transfere direto. Menos fintech local para capturar o float — o gap vs. MELI.
+
+**Magalu — alavancado à formalização (bem posicionado, com risco de execução).** Um varejista enraizado no 1P, nativo de nota fiscal, cujo marketplace nasceu compliance-first. A reforma encolhe o gap de preço contra a concorrência informal — a queixa mais antiga do Magalu — e sua pilha de fintech/ads pode monetizar serviços a sellers. A restrição de balanço limita a agressividade no financiamento do float.
+
+**Shopee — o maior ajuste estratégico (desafiada, adaptável).** A nº 2 do Brasil em share, com a base de sellers domésticos mais dependente de cauda longa e uma linha residual de cross-border na qual agora é substituta tributária. A cunha atinge exatamente seu seller típico; absorvê-la custa take rate justo quando a operação atingiu o break-even. Mitigantes: SeaMoney para crédito do float e adaptabilidade regulatória demonstrada (sobreviveu à tributação das importações de 2024 melhor do que se temia — Figura 13).
+
+**Shein / AliExpress / Temu — a arbitragem se fecha (desafiadas).** Substituição tributária + IBS/CBS integral nas importações + a pilha de tarifas de 2024 empurram os preços desembarcados rumo à paridade doméstica até 2033. O pivô de manufatura local da Shein é a resposta racional e a pré-adapta parcialmente. O crescimento dessas plataformas vira história de logística/sortimento em vez de história de imposto — um jogo mais difícil contra a malha do MELI.
+
+**TikTok Shop — timing errado, vento contrário estrutural (desafiado).** Lançado em maio de 2025 no início de um ciclo de endurecimento de compliance; sua base natural de sellers (micro-sellers, criadores, social sellers) é exatamente a coorte que enfrenta formalização, cunha e aperto de capital de giro do split. O recorte do nanoempreendedor (R$40,5 mil/ano) protege apenas escala de hobby. Já argumentamos que o TikTok Shop poderia capturar 5-9% do e-commerce brasileiro em três anos do lançamento; **a reforma empurra isso para perto/abaixo do piso da faixa**, a menos que o TikTok invista em infraestrutura fiscal de seller que não precisou construir em nenhum outro mercado.
+
+**Casas Bahia / Americanas — matemática tributária neutra, problema de escala (desafiadas).** Como varejistas nativos de nota, seus 1P se beneficiam como o do Magalu. Mas seus marketplaces 3P não têm a pilha de fintech/software para "converter" a cunha, e o opex de compliance é pesado em custo fixo. A reforma eleva a escala mínima eficiente de operar um marketplace — péssimo para os players nº 5-7.
+
+**Marketplaces B2B e plataformas de procurement — vencedores silenciosos.** O crédito integral torna a compra B2B organizada e perfeita em nota *mais* valiosa (crédito é dinheiro). Esperamos que o e-commerce B2B — historicamente subdesenvolvido no Brasil em parte pela complexidade de crédito/ST — seja um bolsão estrutural de crescimento do fim da transição.
+
+<div class="pagebreak"></div>
+
+# Parte V — A Camada de Software: o Trade de "Picks and Shovels" da Reforma
+
+## 5.1 Demanda mandatória: todo CNPJ reimplementa sua lógica tributária, duas vezes
+
+A reforma é, operacionalmente, uma **migração de software forçada para toda a economia formal**: novos leiautes de nota com campos de IBS/CBS (obrigatórios desde janeiro de 2026), novos motores de cálculo (alíquotas, reduções, créditos), operação em paralelo dos dois sistemas até 2032, conciliação de split payment a partir de 2027 e simuladores de opção de regime a cada setembro. Diferentemente da maior parte da demanda de software, esta tem **prazos legais e multas** — os precedentes mais próximos são o SPED (2007-12) e as obrigatoriedades de NF-e, ambos criadores de franquias de software duradouras e lucrativas.
+
+Dimensionamos a oportunidade em **R$4-5 bi/ano de gasto incremental de tax-tech até 2030** sobre uma base atual de ~R$8 bi (Figura 22) — distribuídos entre upgrades de ERP, motores fiscais, middleware de emissão e a categoria nova: conciliação de split/créditos.
+
+![Figura 22 — Gasto com tax-tech: a reforma como "momento SPED"](figures/fig17_software_tam.png)
+
+*Fonte: nossas estimativas, ancoradas em divulgações de fornecedores de ERP/software fiscal e nas taxas de crescimento da era SPED*
+
+## 5.2 Quem captura
+
+**Figura 23 — A pilha de software do seller e a exposição à reforma**
+
+| Camada | Players principais | Efeito da reforma |
 |---|---|---|
-| SMB ERP / management | **Bling (LWSA)**, **Tiny (Olist)**, Omie, ContaAzul | Strongest uplift: regime simulators, new invoice engines, split reconciliation = price increases + reduced churn; reform is their best acquisition channel ever |
-| Marketplace integration hubs | Anymarket, Plugg.to, hub features within Bling/Tiny | Must carry seller fiscal status across platforms; consolidation likely (compliance raises build cost) |
-| Enterprise ERP | **TOTVS**, SAP, Oracle | Multi-year, non-discretionary upgrade cycle across the entire client base; TOTVS the obvious listed proxy |
-| Tax engines / content | Systax, **Avalara**, **Sovos**, **Thomson Reuters**, Solfácil-style verticals | Rate/rule determination during an 8-year dual-system period is maximal-complexity — peak value window 2026-2033 |
-| Commerce platforms | **VTEX**, Nuvemshop, Shopify ecosystem, Infracommerce | Must ship native IBS/CBS checkout/pricing ("tax 'por fora'" changes display and promo math); compliance becomes a sales feature vs. global rivals |
-| Fintech/payment rails | Acquirers, PSPs, platform fintechs | Split payment is a new mandatory product line; per-transaction orchestration fees plausible |
+| ERP / gestão para PME | **Bling (LWSA)**, **Tiny (Olist)**, Omie, ContaAzul | Maior uplift: simuladores de regime, novos motores de nota, conciliação de split = aumento de preço + churn menor; a reforma é seu melhor canal de aquisição da história |
+| Hubs de integração com marketplaces | Anymarket, Plugg.to, funções de hub do Bling/Tiny | Precisam carregar o status fiscal do seller entre plataformas; consolidação provável (compliance eleva o custo de construir) |
+| ERP enterprise | **TOTVS**, SAP, Oracle | Ciclo plurianual e não discricionário de upgrade em toda a base de clientes; TOTVS é a proxy listada óbvia |
+| Motores fiscais / conteúdo | Systax, **Avalara**, **Sovos**, **Thomson Reuters** | Determinação de alíquota/regra durante oito anos de sistema duplo é complexidade máxima — janela de valor de pico 2026-2033 |
+| Plataformas de commerce | **VTEX**, Nuvemshop, ecossistema Shopify, Infracommerce | Precisam embarcar IBS/CBS nativo no checkout/precificação (o imposto "por fora" muda exibição e matemática promocional); compliance vira argumento de venda contra rivais globais |
+| Trilhos de fintech/pagamento | Adquirentes, PSPs, fintechs de plataforma | Split payment é uma nova linha de produto obrigatória; tarifas de orquestração por transação são plausíveis |
 
-*Source: our framework; bolded names are listed (LWSA3, TOTS3, VTEX) or global leaders*
+*Fonte: nosso framework; nomes em negrito são listados (LWSA3, TOTS3, VTEX) ou líderes globais*
 
-Three dynamics investors should internalize:
+Três dinâmicas que investidores deveriam internalizar:
 
-1. **Churn inversion.** SMB software's perennial problem is seller mortality. During 2026-29, switching *away* from your fiscal software mid-transition is dangerous — we expect record-low churn and strong pricing power for incumbent SMB ERPs, partially offset by elevated long-tail seller deaths.
-2. **The hump is revenue.** The compliance-cost hump of Figure 19 is, dollar for dollar, someone's bookings: accountants, ERPs, tax engines, consultants. The transition is *the* growth story; the steady state (genuinely simpler taxes) implies some post-2033 demand normalization — a long-dated risk the market can ignore for now.
-3. **Platforms will buy, not just build.** The fastest route to seller fiscal services is acquiring SMB ERP/tax assets. We would not be surprised by platform-led M&A into this layer in 2026-28 (the strategic logic that made LWSA buy Bling in 2021 now applies to marketplaces themselves).
+1. **Inversão do churn.** O problema perene do software de PME é a mortalidade do seller. Em 2026-29, trocar de software fiscal *no meio* da transição é perigoso — esperamos churn recorde de baixa e forte poder de preço para os ERPs de PME incumbentes, parcialmente compensados pela mortalidade elevada na cauda longa.
+2. **A corcova é receita.** A corcova de custo de compliance da Figura 19 é, real por real, o bookings de alguém: contadores, ERPs, motores fiscais, consultorias. A transição é *a* história de crescimento; o regime permanente (impostos genuinamente mais simples) implica alguma normalização de demanda pós-2033 — um risco de prazo longo que o mercado pode ignorar por ora.
+3. **Plataformas vão comprar, não só construir.** O caminho mais rápido para serviços fiscais de seller é adquirir ativos de ERP/tax de PME. Não nos surpreenderia M&A liderado por plataformas nessa camada em 2026-28 (a lógica estratégica que levou a LWSA a comprar o Bling em 2021 agora vale para os próprios marketplaces).
